@@ -24,7 +24,7 @@ JEMMA will be officially released on Oct. 15, 2013.
 
 # Versions and Milestones 
 
-- **[Version 0.0.1](wiki/Milestone-0.0.1)** *(released on OCt. 15, 2013)*
+- **[Version 0.0.1](wiki/Milestone-0.0.1)** *(released on Oct. 15, 2013)*
 - **[Milestone 0.0.2](wiki/Milestone-0.0.2)** 
 - **[Milestone 0.0.3](wiki/Milestone-0.0.3)**
 
