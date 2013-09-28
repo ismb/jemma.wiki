@@ -1,4 +1,4 @@
-Welcome to the JEMMA Wiki
+Welcome to the JEMMA Wiki ![jemma logo](https://raw.github.com/wiki/ismb/jemma/img/jemma.png)
 
 JEMMA stands for **J**ava **E**nergy **M**anage**M**ent **A**pplication framework.
 
