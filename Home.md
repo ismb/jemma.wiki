@@ -2,7 +2,7 @@ Welcome to the JEMMA Wiki
 
 JEMMA stands for **J**ava **E**nergy **M**anage**M**ent **A**pplication framework.
 
-**This WIKI is Under construction!**
+**This WIKI is under construction!**
 JEMMA will be officially released on Oct. 15, 2013.
 
 ***
