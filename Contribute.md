@@ -7,8 +7,8 @@ This guide will help you setting up Eclipse Plugin Development Environment to co
 
 To contribute to the JEMMA project it is essential for you to have:
 
-	-[GIT SCM](http://git-scm.com/)
-	-[Maven 3.x](http://maven.apache.org/)
+-[GIT SCM](http://git-scm.com/)
+-[Maven 3.x](http://maven.apache.org/)
 
 If you use Eclipse we suggest do download latest [Kepler release](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/keplersr1)
 
