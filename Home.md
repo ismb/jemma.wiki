@@ -11,16 +11,19 @@ JEMMA will be officially released on Oct. 15, 2013.
 
 - [What is JEMMA](wiki/WhatIsJemma)
 - [Documentation and Tutorials](wiki/Documentation)
-	- [The Hello Jemma Tutorial](wiki/Tutorial-HelloJemma)
+	- [How-to: run Jemma with FlexKey and smart plugs on your own PC](wiki/RunOnPc)
 - [Frequently Asked Questions (F.A.Q.)](wiki/FAQs)
 
 # Developers documentation
 
+- Contributing to JEMMA [How-to: get the source and run it on Eclipse PDE](wiki/Contribute)
+- Visit our [Issue Tracker on github](https://github.com/ismb/jemma/issues)
 - [The JEMMA SW Architecture and ToolChain](wiki/SWArch)
 - The Current [list of bundles](wiki/Bundles)
 - Collaboration tools:
 	- The JEMMA [General Mailing list](https://groups.google.com/forum/#!forum/jemma-general)
 		- (click [here](https://groups.google.com/forum/#!forum/jemma-general/join) to subscribe)
+- [The Hello Jemma Tutorial](wiki/Tutorial-HelloJemma)
 
 # Versions and Milestones 
 
