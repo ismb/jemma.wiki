@@ -17,10 +17,11 @@ You don't have a ZigBee certified White good? Don't worry! you can monitor your 
 ##Main features
 
 The main features of Jemma are:
-	- **Plug&Play**: Jemma is able to dynamicly discovery and instantiate the proper driver module when a new ZigBee HA device is attached to the network.
-	- **Advanced Forecasting features**: Jemma is able to forecast consumption of appliances and suggest a better behavior to the consumer in order for him to save money and be more eco-friendly
-	- **Ready for micro-generation**: Jemma is ready to integrate micro generation facilities (like Photovoltaic panels) 
-	- **Secure**: Jemma infrastructure is engineerd to securely transport and manage sensitive data (power consumption, washing machine cycles, energy generation, etc.)
+
+- **Plug&Play**: Jemma is able to dynamicly discovery and instantiate the proper driver module when a new ZigBee HA device is attached to the network.
+- **Advanced Forecasting features**: Jemma is able to forecast consumption of appliances and suggest a better behavior to the consumer in order for him to save money and be more eco-friendly
+- **Ready for micro-generation**: Jemma is ready to integrate micro generation facilities (like Photovoltaic panels) 
+- **Secure**: Jemma infrastructure is engineerd to securely transport and manage sensitive data (power consumption, washing machine cycles, energy generation, etc.)
 
 ##Jemma GUI
 
