@@ -1,9 +1,16 @@
 Running JEMMA provisioning data to Energy@Home server
 =====================================================
 **Work in progress**
-![gui snapshot](http://raw.github.com/wiki/ismb/jemma/img/gui_snapshot.png)
+
 
 If you use provided Energy@Home server to post data for your sensors, you can take advantage of a graphical user interface already provided to visualize data.
+The images below provides some examples of features included in the GUI
+
+**GUI for energy consumption**
+![gui snapshot](http://raw.github.com/wiki/ismb/jemma/img/gui_snapshot.png)
+
+**GUI for energy consumption and production***
+![gui photovoltaic snapshot](http://raw.github.com/wiki/ismb/jemma/img/gui_photo_snapshot.png)
 
 ##Registration
 
