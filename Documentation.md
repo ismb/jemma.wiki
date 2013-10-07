@@ -1,2 +1,2 @@
 **This WIKI is Under construction!**
-JEMMA will be officially released on Oct. 15, 2013.
+[How-to: run Jemma with FlexKey and smart plugs on your own PC](wiki/RunOnPc)
