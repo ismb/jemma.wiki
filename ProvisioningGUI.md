@@ -7,9 +7,11 @@ If you use provided Energy@Home server to post data for your sensors, you can ta
 The images below provides some examples of features included in the GUI
 
 **GUI for energy consumption**
+
 ![gui snapshot](http://raw.github.com/wiki/ismb/jemma/img/gui_snapshot.png)
 
-**GUI for energy consumption and production***
+**GUI for energy consumption and production**
+
 ![gui photovoltaic snapshot](http://raw.github.com/wiki/ismb/jemma/img/gui_photo_snapshot.png)
 
 ##Registration
