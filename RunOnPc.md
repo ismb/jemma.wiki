@@ -14,7 +14,7 @@ Dowlnoad Gateway Abstraction Layer for your own operating system from [here](htt
 
 ##Running GAL
 
-Before launching GAL, make sure your plug (or other ZigBee device) is properly associated with the FlexKey. If not, follow [these instructions](wiki/PlugKeyAttach).
+Before launching GAL, make sure your plug (or other ZigBee device) is properly associated with the FlexKey. If not, follow [these instructions](PlugKeyAttach).
 Connect the FlexKey to your pc, wait for your OS to detect and instantiate a proper driver for it.
 
 
