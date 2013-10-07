@@ -27,7 +27,7 @@ Download Jemma Binary distribution from [here](http://www.example.com) and unpac
 
 ###Configuring Jemma
 
-To use Energy@Home server and GUI, follow the instructions provided [here](wiki/ProvisioningGUI).
+To use Energy@Home server and GUI, follow the instructions provided [here](ProvisioningGUI).
 
 
 ###Running Jemma
