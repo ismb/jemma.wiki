@@ -1,1 +1,2 @@
-TBD
+- **[Milestone 0.0.2](wiki/Milestone-0.0.2)** 
+- **[Milestone 0.0.3](wiki/Milestone-0.0.3)**
