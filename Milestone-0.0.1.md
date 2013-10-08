@@ -5,12 +5,14 @@
 
 # Key features
 
+*(High-level description of the key features planned for this milestone)*
+
  - *TBD*
  - *TBD*
  - *TBD*
 
-# Bundle list and binary release
+# Bundle list 
 
- - Bundle_name_xx-0.5.2
+ - Bundle_name_xx-0.5.2 ([jar](),[mvn]())
  - *TBD*
  - *TBD*
