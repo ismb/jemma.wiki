@@ -2,6 +2,7 @@
 
 - **Release date**: Oct. 15, 2013
 - **Issues**: [on the tracker](https://github.com/ismb/jemma/issues?milestone=1)
+- **Browse code**: [on GitHub](https://github.com/ismb/jemma/tree/0.0.1)
 
 # Key features
 
