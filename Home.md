@@ -8,7 +8,7 @@ JEMMA stands for **J**ava **E**nergy **M**anage**M**ent **A**pplication framewor
 
 This wiki currently hosts:
 
-- The [Users Documentation](User-Documentation)
-- The [Developers Documentation](Developers-Documentation)
-- Information about [Versions](Versions)
-- Information about [Milesones](Milestones)
+- The [Users Documentation](wiki/User-Documentation)
+- The [Developers Documentation](wiki/Developers-Documentation)
+- Information about [Versions](wiki/Versions)
+- Information about [Milesones](wiki/Milestones)
