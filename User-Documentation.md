@@ -1,4 +1,4 @@
-- [What is JEMMA](wiki/WhatIsJemma)
-- [Documentation and Tutorials](wiki/Documentation)
-	- [How-to: run Jemma with FlexKey and smart plugs on your own PC](wiki/RunOnPc)
-- [Frequently Asked Questions (F.A.Q.)](wiki/FAQs)
+- [What is JEMMA](WhatIsJemma)
+- [Documentation and Tutorials](Documentation)
+	- [How-to: run Jemma with FlexKey and smart plugs on your own PC](RunOnPc)
+- [Frequently Asked Questions (F.A.Q.)](FAQs)
