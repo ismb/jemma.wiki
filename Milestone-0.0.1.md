@@ -16,7 +16,7 @@
 
 | Bundle name | version | link  |
 |-------------|-------------|-----|
-| Bundle_name_tbc | x.y.z | [jar](),[mvn]() |
+| Bundle_name_tbc | x.y.z | ([jar](),[mvn]() |)
 | ... | ... | ... |
 | ... | ... | ... |
 
