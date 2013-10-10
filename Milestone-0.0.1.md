@@ -14,6 +14,12 @@
 
 # Bundle list 
 
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
  - Bundle_name_xx-0.5.2 ([jar](),[mvn]())
  - *TBD*
  - *TBD*
