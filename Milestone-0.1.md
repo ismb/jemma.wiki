@@ -6,14 +6,14 @@
 
 # Bundle list 
 
-| Bundle name | version | link  |
-|-------------|-------------|-----|
-| Bundle_name_tbc | x.y.z | ([jar]()),([mvn]())|
-| ... | ... | ... |
-| ... | ... | ... |
+| Bundle name | version | link |
+|-------------|-------------:|:----:|
+|...|...|...|
 
 # Key features
 
 *(High-level description of the key features planned for this milestone)*
 
- - TBC
+- Inclusion of Bugfixes and new features already developed by T.I.
+- Maven-based release.
+- ...
