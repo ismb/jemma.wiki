@@ -7,7 +7,7 @@ In order for JEMMA to properly obtain data from zigbee device, the Gateway Abstr
 
 ###Get GAL
 
-Dowlnoad Gateway Abstraction Layer for your own operating system from [here](http://www.example.com)
+Dowlnoad Gateway Abstraction Layer for your Linux and Windows from [here](http://130.192.85.149:8888/gal-linux-win-5.3.15.zip)
 
 ###Configure GAL
 
