@@ -9,7 +9,7 @@
 *(Note: links are missing because Version 0.0.1 has been released as full target platform)*
 
 | Bundle name | version |
-|-------------|-------------:|
+|-------------|:-------------:|
 |org.energy-home.jemma.osgi.ah.adapter.http|2.0.2|
 |org.energy-home.jemma.osgi.ah.app|3.1.3|
 |org.energy-home.jemma.osgi.ah.configurator|1.0.6|
