@@ -6,13 +6,15 @@
 
 # Bundle list 
 
+*(Note: links are missing because Version 0.0.1 has been released as full target platform)*
+
 | Bundle name | version |
 |-------------|-------------|-----|
-|org.energy-home.jemma.osgi.ah.adapter.http||
-|org.energy-home.jemma.osgi.ah.app||
-|org.energy-home.jemma.osgi.ah.configurator||
-|org.energy-home.jemma.osgi.ah.energyathome||
-|org.energy-home.jemma.osgi.ah.felix.console.web||
+|org.energy-home.jemma.osgi.ah.adapter.http|2.0.2|
+|org.energy-home.jemma.osgi.ah.app|3.1.3|
+|org.energy-home.jemma.osgi.ah.configurator|1.0.6|
+|org.energy-home.jemma.osgi.ah.energyathome|2.2.22|
+|org.energy-home.jemma.osgi.ah.felix.console.web|1.0.7|
 |org.energy-home.jemma.osgi.ah.greenathome||
 |org.energy-home.jemma.osgi.ah.hac||
 |org.energy-home.jemma.osgi.ah.hac.lib||
@@ -27,7 +29,6 @@
 |org.energy-home.jemma.osgi.device.zgd||
 |org.energy-home.jemma.osgi.utils||
 |org.energy-home.jemma.osgi.zgd||
-
 
 # Key features
 
