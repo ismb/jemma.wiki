@@ -8,11 +8,11 @@ The images below provides some examples of features included in the GUI
 
 **GUI for energy consumption**
 
-![gui snapshot](http://raw.github.com/wiki/ismb/jemma/img/gui_snapshot.png)
+[[img/gui_snapshot.png]]
 
 **GUI for energy consumption and production**
 
-![gui photovoltaic snapshot](http://raw.github.com/wiki/ismb/jemma/img/gui_photo_snapshot.png)
+[[img/gui_photo_snapshot.png]]
 
 ##Registration
 
