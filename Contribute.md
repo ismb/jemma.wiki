@@ -42,7 +42,7 @@ The **dependencies** directory contains all bundles required by the target platf
 
 1. Open eclipse
 2. Open Window -> Preferences menu
-3. Go to "Plug-in Development" -> Target Platform in menu tree
+3. Go to "_Plug-in Development_" -> Target Platform in menu tree
 4. Click on "Add..." button
 5. Select "Nothing: Start with an empty target definition" and press "Next >"
 6. In "Locations" tab, click on "Add..." button.
