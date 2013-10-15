@@ -28,7 +28,17 @@ This will also compile and install in your local maven repository JEMMA's bundle
 
 ##Setting required target platform
 
-Once you've generated eclipse projects with maven, a library folder (called **"libs"**) have been created, it contains all bundles required by the target platform in eclipse. To use it you have to add a target platform definition wollowing instructions provided below:
+Once you've generated eclipse projects with maven, you can find inside "Distribution/target" the following folders structure:
+
+	target
+	|-- archive-tmp
+	`-- jemma.Distribution-0.0.1-bin
+	    `-- modules
+	        |-- dependencies
+	        `-- jemma
+
+
+The **dependencies** directory contains all bundles required by the target platform in eclipse. To use it you have to add a target platform definition following instructions provided below:
 
 1. Open eclipse
 2. Open Window -> Preferences menu
@@ -36,7 +46,7 @@ Once you've generated eclipse projects with maven, a library folder (called **"l
 4. Click on "Add..." button
 5. Select "Nothing: Start with an empty target definition" and press "Next >"
 6. In "Locations" tab, click on "Add..." button.
-7. Select directory on the menu and specify the path of "libs" folder as Location. Then click "Next >".
+7. Select directory on the menu and specify the path of "dependencies" folder as Location. Then click "Next >".
 8. A list of available plugins will appear, click "Finish" to confirm and "Finish" again to Exit the "Edit Target Definition" GUI.
 9. Remember to set the just-created target platform as Active (tick the checkbox) and press ok.
 
