@@ -48,7 +48,12 @@ The **dependencies** directory contains all bundles required by the target platf
 6. In "_Locations_" tab, click on "_Add..._" button.
 7. Select directory on the menu and specify the path of "_dependencies_" folder as Location. Then click on "_Next >_" button.
 8. A list of available plugins will appear, click "_Finish_" to confirm, the "_Edit target definition_" window should look like the one show in the image below.
+
+[[img/eclipse_tp.png]]
+
 10.   Click "_Finish_"  and set the just-created target platform as Active (tick the checkbox as shown in the figure below) and press ok.
+
+[[img/eclipse_tp_check.png]]
 
 **Important note**: Every time you re-generate eclipse projects using maven, make sure the target platform is properly reloaded by eclipse PDE, sometimes an eclipse restart is required.
 
