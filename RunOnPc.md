@@ -17,7 +17,7 @@ Run the GAL launching _start.sh_ (on Linux) or _start COM3.bat_ (on Windows).
 
 ###Get Jemma
 
-Download Jemma Binary distribution for windows and linux from [here](http://www.example.com) and unpack it.
+Download Jemma Binary distribution for windows and linux from [here](https://github.com/ismb/jemma/releases/download/v0.0.1/jemma-0.0.1.zip) and unpack it.
 
 ###Running Jemma
 
