@@ -9,27 +9,27 @@ In order for JEMMA to properly obtain data from zigbee device, the Gateway Abstr
 
 Dowlnoad Gateway Abstraction Layer for your Linux and Windows from [here](http://130.192.85.149:8888/gal-linux-win-5.3.15.zip)
 
-###Configure GAL
-
-
 ##Running GAL
-
-Before launching GAL, make sure your plug (or other ZigBee device) is properly associated with the FlexKey. If not, follow [these instructions](PlugKeyAttach).
 Connect the FlexKey to your pc, wait for your OS to detect and instantiate a proper driver for it.
+Run the GAL launching _start.sh_ (on Linux) or _start COM3.bat_ (on Windows).
 
-
-##Jemma configuration and execution
+##Jemma execution
 
 ###Get Jemma
 
-Download Jemma Binary distribution from [here](http://www.example.com) and unpack it.
-
-
-###Configuring Jemma
-
-To use Energy@Home server and GUI, follow the instructions provided [here](ProvisioningGUI).
-
+Download Jemma Binary distribution for windows and linux from [here](http://www.example.com) and unpack it.
 
 ###Running Jemma
+
+You can run JEMMA by executing *start_jemma.sh* (on Linux) or *start_jemma.bat* (on Windows).
+
+Now open your browser and visit the page **[http://localhost:8080/system/console/ah](http://localhost:8080/system/console/ah)**. You can login with these credentials:
+
+	user: admin
+	password:admin
+
+**NOTE:** you can edit both port and credentials of felix web console by editing the file *configuration/config.ini* in the JEMMA distribution.
+
+On this felix webconsole tab will let you interact with ZigBee plugs and appliances. This GUI will also let you interact with the ZigBee network to install appliances and associate plugs.
 
 
