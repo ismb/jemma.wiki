@@ -81,7 +81,7 @@ Now, in the "Arguments" tab, specify these parameters:
 
 * Common eclipse params
 
-	\-Dosgi.bundles.defaultStartLevel=4
+	-Dosgi.bundles.defaultStartLevel=4
 	-Declipse.ignoreApp=true
 	-Dosgi.noShutdown=true
 	-Dorg.osgi.framework.bootdelegation = *
