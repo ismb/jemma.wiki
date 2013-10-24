@@ -1,7 +1,7 @@
 Howto: run Jemma with FlexKey and smart plugs on your own PC
 ============================================================
 
-In order for JEMMA to properly obtain data from zigbee device, the Gateway Abstraction Layer must be downloaded and executed on your pc. Follow instructions below to properly setup your environment
+In order for JEMMA to properly obtain data from zigbee device, the Gateway Abstraction Layer must be downloaded and executed on your pc. Follow instructions below to properly setup your environment. At the moment, JEMMA is tested with [FlexKey and FlexPlug by FlexGrid](http://www.flexgrid.it/eng/prodotti.html).
 
 ##Setting up Gateway Abstration Layer
 
