@@ -19,9 +19,11 @@ To get JEMMA code you can type:
 
 	git clone https://github.com/ismb/jemma.git
 
+This command will create a folder named *jemma* containing the software.
+
 ##Generating Eclipse project
 
-To generate eclipse project, run this command:
+To generate eclipse project, run this command from the *jemma* folder:
 
 	mvn clean package eclipse:eclipse -Declipse.pde install
 
