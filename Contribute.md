@@ -10,6 +10,7 @@ To contribute to the JEMMA project it is essential for you to have:
 - [GIT SCM](http://git-scm.com/)
 - [Maven 3.x](http://maven.apache.org/)
 - [Gateway Abstraction Layer](http://130.192.85.149:8888/gal-linux-win-5.3.15.zip)
+- Java JDK 1.6+ (tested with Oracle JDK 1.6 and 1.7)
 
 If you use Eclipse we suggest do download latest [Kepler release](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/keplersr1)
 
