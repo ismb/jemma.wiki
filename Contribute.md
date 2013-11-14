@@ -84,33 +84,42 @@ Now, in the "Arguments" tab, specify these parameters:
 
 * Common eclipse params
 
+```
 	-Dosgi.bundles.defaultStartLevel=4
 	-Declipse.ignoreApp=true
 	-Dosgi.noShutdown=true
 	-Dorg.osgi.framework.bootdelegation = *
 	-Dequinox.ds.error=true
 	-Dequinox.ds.print=true
+```
 
 * Set this to *false* if you want to use the GUI to configure new appliances. If you want automatic installation of appliances set the value to *true*
 
+```
 	-Dit.telecomitalia.ah.driver.autoinstall=true
+```
 
 * GAL configuration
 
+```
 	-Dit.telecomitalia.zgd.disable-restlet-console=false
 	-Dit.telecomitalia.zgd.gateway-root=http://127.0.0.1:9000
 	-Dit.telecomitalia.zgd.local-address=127.0.0.1
 	-Dit.telecomitalia.zgd.bind-device=false
+```
 
 * OSGi services  ports parameters
 
+```
 	-Dorg.osgi.service.http.port=8080
 	-Dorg.eclipse.equinox.http.jetty.http.port=8080
 	-Dorg.eclipse.equinox.http.jetty.https.enabled=false
 	-Dorg.eclipse.equinox.http.jetty.https.port=443
+```
 
 * Logging configuration
 
+```
 	-Dorg.apache.commons.logging.Log=org.apache.commons.logging.impl.SimpleLog
 	-Dorg.apache.commons.logging.simplelog.defaultlog=debug
 	-Dorg.apache.commons.logging.simplelog.showlogname=true
@@ -121,11 +130,14 @@ Now, in the "Arguments" tab, specify these parameters:
 	-Dorg.apache.commons.logging.simplelog.log.httpclient.wire.header=ERROR
 	-Dorg.apache.commons.logging.simplelog.log.org.apache.http=ERROR
 	-Dorg.apache.commons.logging.simplelog.log.org.apache.http.wire=ERROR
+```
 
 * User and password to be used to access to the felix web console
 
+```
 	-Dfelix.webconsole.username=admin
 	-Dfelix.webconsole.password=admin
+```
 
 ##RUN!
 Now you have to launch the GAL (as specified in the [RunOnPc](https://github.com/ismb/jemma/wiki/RunOnPc) guide) and run/debug JEMMA components by selecting the OSGi Run Configuration you have just created.
