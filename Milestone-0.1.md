@@ -39,4 +39,3 @@
 - Full Maven-based release.
 - Java GAL Release
 - Cleaning-up log messages and levels
-- ...
