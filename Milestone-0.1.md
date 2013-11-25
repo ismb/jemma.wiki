@@ -1,6 +1,7 @@
 # Milestone summary
 
 - **Planned Release date**: Jan 31st, 2014
+- **Feature freeze date**: Dec 31st, 2013
 - **Tracked Issues**: [on the tracker](https://github.com/ismb/jemma/issues?milestone=2)
 - **Browse code**: [on GitHub](https://github.com/ismb/jemma/tree/0.1)
 
