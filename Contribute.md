@@ -88,7 +88,6 @@ Now, in the "Arguments" tab, specify these parameters:
 	-Dosgi.bundles.defaultStartLevel=4
 	-Declipse.ignoreApp=true
 	-Dosgi.noShutdown=true
-	-Dorg.osgi.framework.bootdelegation = *
 	-Dequinox.ds.error=true
 	-Dequinox.ds.print=true
 ```
