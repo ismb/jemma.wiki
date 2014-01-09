@@ -3,7 +3,7 @@ First of all, make sure you have a fresh and clean local copy of JEMMA
 	git pull
 	mvn clean
 
-Then modify the parent pom.xml, in the section "Modules": uncomment jemma.osgi.javagal and jemma.osgi.javagal.rest and comment jemma.osgi.device.zgd and jemma.osgi.zgd. The result should be similar to the code shown below:
+Then modify the parent pom.xml, in the section "Modules": uncomment jemma.osgi.javagal and jemma.osgi.javagal.rest and comment jemma.osgi.device.zgd. The result should be similar to the code shown below:
 
          <modules>
                 <module>jemma.launch</module>
@@ -19,7 +19,7 @@ Then modify the parent pom.xml, in the section "Modules": uncomment jemma.osgi.j
                 <module>jemma.osgi.javagal.rest</module>
                 <!--<module>jemma.osgi.device.zgd</module>-->
                 <module>jemma.osgi.ah.felix.console.web</module>
-                <!--<module>jemma.osgi.zgd</module>-->
+                <module>jemma.osgi.zgd</module>
                 <module>jemma.osgi.ah.energyathome</module>
                 <module>jemma.osgi.ah.greenathome</module>
                 <module>jemma.osgi.ah.webui.base</module>
