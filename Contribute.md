@@ -38,7 +38,7 @@ In Eclipse:
 
 1. Select "Import..." from "File" menu.
 2. Select "General" -> "Existing Projects into Workspace"
-3. Specify project root folder (with the maven parent project) as  root folder
+3. Specify project root folder
 4. Check the option "Search for nexted projects"
 5. Click "Finish".
 
