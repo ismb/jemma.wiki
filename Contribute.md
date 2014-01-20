@@ -4,7 +4,7 @@ JEMMA follows the [fork&pull process](https://help.github.com/articles/using-pul
 
 The fork&pull process works as follows:
 
-- You can start by [Forking our main git repository](https://github.com/ismb/jemma/fork). This will create a jemma fork named *your-user-name/jemma*
+- You can start by [Forking our main git repository](https://github.com/ismb/jemma/fork). This will create a jemma fork named `your-user-name/jemma`
 - Checkout your cloned repository by doing `git clone git@github.com:your-user-name/jemma.git`
 - On your cloned repository, create a branch with a sensible name (e.g. *new-automation-feature-1*).
     - In case you are working to solve one of the [known issues](https://github.com/ismb/jemma/issues), please include the issue number in the branch name (e.g. *implementing-issue-41*).
