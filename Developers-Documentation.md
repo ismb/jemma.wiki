@@ -1,6 +1,6 @@
 # HowTOs and Tutorials
 
-- [**How-to** get JEMMA source code and run it on Eclipse PDE](Tutorial-JemmaOnEclipse)
+- [**How-to** get JEMMA source code and run it on Eclipse PDE](JemmaOnEclipse)
 - [The Hello Jemma **Tutorial**](Tutorial-HelloJemma)
 
 # Documentation
