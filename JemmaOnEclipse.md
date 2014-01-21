@@ -86,6 +86,6 @@ Run the GAL launching _start.sh_ (on Linux) or _start COM3.bat_ (on Windows).
 If you want to use the embedded JavaGAL just connect the FlexKey to the pc.
 
 ##Run from launch configuration
-Open eclipse menu "Run->Run Configurations". A Launch configuration called _zgd_ is avaliable as OSGI Framework configuration for those running the legacy gal, as shown in the figure below. If you want tu use JavaGAL you can select javagal Linux or javagal Windows launch configurations.
+Open eclipse menu "Run->Run Configurations". A Launch configuration called _zgd_ is avaliable as OSGI Framework configuration for those running the legacy gal, as shown in the figure below. If you want tu use JavaGAL you can select *javagal Linux* or *javagal Windows* launch configurations.
 
 [[img/eclipse_launch.png]]
