@@ -9,7 +9,7 @@ To contribute to the JEMMA project it is essential for you to have:
 
 - [GIT SCM](http://git-scm.com/)
 - [Maven 3.x](http://maven.apache.org/)
-- [Gateway Abstraction Layer](http://130.192.85.149:8888/gal-linux-win-5.3.15.zip) (or [Follow this guide](How-to-build-Jemma-with-JavaGAL) if you want to use embedded Java GAL)
+- [Gateway Abstraction Layer](http://130.192.85.149:8888/gal-linux-win-5.3.15.zip) (or skip this step if you want to use embedded Java GAL)
 - Java JDK 1.6+ (tested with Oracle JDK 1.6 and 1.7)
 
 If you use Eclipse we suggest do download latest [Kepler release](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/keplersr1)
@@ -80,16 +80,12 @@ From Eclipse, open *jemma.target* file in *jemma.Distribution* project and from 
 **Important note**: Every time you re-generate eclipse projects using maven, make sure the target platform is properly reloaded by eclipse PDE, sometimes an eclipse restart is required.
 
 
-
-##Get GAL
-
-Dowlnoad Gateway Abstraction Layer for your Linux and Windows from [here](http://130.192.85.149:8888/gal-linux-win-5.3.15.zip)
-
 ##Running GAL
-Connect the FlexKey to your pc, wait for your OS to detect and instantiate a proper driver for it.
+If you are using the legacy GAL downloaded in the first step of this guide, connect the FlexKey to your pc, wait for your OS to detect and instantiate a proper driver for it.
 Run the GAL launching _start.sh_ (on Linux) or _start COM3.bat_ (on Windows).
+If you want to use the embedded JavaGAL just connect the FlexKey to the pc.
 
 ##Run from launch configuration
-Open eclipse menu "Run->Run Configurations". A Launch configuration called _zgd_ is avaliable as OSGI Framework configuration as shown in the figure below
+Open eclipse menu "Run->Run Configurations". A Launch configuration called _zgd_ is avaliable as OSGI Framework configuration for those running the legacy gal, as shown in the figure below. If you want tu use JavaGAL you can select javagal Linux or javagal Windows launch configurations.
 
 [[img/eclipse_launch.png]]
