@@ -1,26 +1,21 @@
 1. [jemma.osgi.zgd]
-> 
-***
-Declarative Service (OSGI-INF)
-		1. EquinoxZgdCommandProvider 
-			Used to extend the command lines for OSGi (ZigBee Gateway commands)
-		2. GatewayActivator
-			Manage and Register The  GatewayInterface.
-			Configuration Parameters
-				1. PROP_ZGD_BIND_DEVICE_NAME = "it.telecomitalia.zgd.bind-device"
-				2. jgal.debug
-				3. zgd.port
-				4. GATEWAY_ROOT_URI
-				5. osgi.command.scope
-				
-	- Activator Services  (registerService)
-		1. GatewayInterface 
-			Endpoint for Interacting with the GAL device like Events, Nodes, Discovery.
-			
-	- Refrenced Services (ServiceTracker, getServiceReference or OSGI_INF)
-		1. Gateway Interface
-		2. iGAL
-		
+   - Declarative Service (OSGI-INF)
+   	1. EquinoxZgdCommandProvider 
+	     Used to extend the command lines for OSGi (ZigBee Gateway commands)
+        2. GatewayActivator
+	     Manage and Register The  GatewayInterface.			
+   - Activator Services  (registerService)
+	1. GatewayInterface 
+	     Endpoint for Interacting with the GAL device like Events, Nodes, Discovery.			
+   - Refrenced Services (ServiceTracker, getServiceReference or OSGI_INF)
+	     1. Gateway Interface
+	     2. iGAL
+	3. Configuration Parameters
+	      1. PROP_ZGD_BIND_DEVICE_NAME = "it.telecomitalia.zgd.bind-device"
+	      2. jgal.debug
+	      3. zgd.port
+	      4. GATEWAY_ROOT_URI
+	      5. osgi.command.scope			
 	- Configuration Parameters
 		- GatewayProperties 
 			 1.  GATEWAY_NAMESPACE = "it.telecomitalia.zgd.gateway-namespace"
