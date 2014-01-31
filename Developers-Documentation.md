@@ -3,6 +3,7 @@
 - [What is JEMMA](https://github.com/ismb/jemma/wiki/WhatIsJemma)
 - [The JEMMA SW Architecture and ToolChain](SWArch)
 - The Current [list of bundles](Bundles)
+- [Supported Hardware](SupportedHardware)
 
 # How-to and Tutorials
 
