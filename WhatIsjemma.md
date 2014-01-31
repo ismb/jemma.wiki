@@ -21,7 +21,6 @@ The main features of Jemma are:
 
 You can automagically take advantage of the graphical user interface provided by Telecom Italia to monitor and control your own appliances.
 
-**Add link**
-If you prefere, you can store data on your own server, implementing it as specified [here](http://www.example.com).
+If you prefee, you can store data on your own server, implementing it as specified [here](http://www.example.com).
 
   
