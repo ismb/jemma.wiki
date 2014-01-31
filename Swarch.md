@@ -1,5 +1,7 @@
-### 1. [jemma.osgi.zgd]
-> > > *  Declarative Service (OSGI-INF)
+1. [jemma.osgi.zgd]
+> 
+***
+Declarative Service (OSGI-INF)
 		1. EquinoxZgdCommandProvider 
 			Used to extend the command lines for OSGi (ZigBee Gateway commands)
 		2. GatewayActivator
