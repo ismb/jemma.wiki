@@ -1,8 +1,5 @@
 ### 1. [jemma.osgi.zgd]
-
-######################################################	
-[1.] - #Bundle name [jemma.osgi.zgd]
-	- Declarative Service (OSGI-INF)
+> > > *  Declarative Service (OSGI-INF)
 		1. EquinoxZgdCommandProvider 
 			Used to extend the command lines for OSGi (ZigBee Gateway commands)
 		2. GatewayActivator
