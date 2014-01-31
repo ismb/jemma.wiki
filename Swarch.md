@@ -75,9 +75,8 @@
 	      18. ZGD_DONGLE_TYPE_PROP_NAME = "zgd.dongle.type"
 	      19. ZGD_DONGLE_SPEED_PROP_NAME = "zgd.dongle.speed"
 	      20. ZGD_DEBUG_PROP_NAME = "zgd.log.debug"
-######################################################		
 		
-[4.] - #Bundle  [jemma.osgi.javagal.rest]
+# 4. [jemma.osgi.javagal.rest]
 	- Declarative Service (OSGI-INF)
 		- None
 	- Activator
