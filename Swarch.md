@@ -42,6 +42,7 @@
 	     None
 	- Configuration Parameters
 	     None
+
 # 3. [jemma.osgi.javagal]
 	- Declarative Service (OSGI-INF)
 		- None
