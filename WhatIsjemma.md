@@ -1,12 +1,6 @@
 What is Jemma
 =============
 
-**This WIKI is Under construction!**
-
-TODO:
-**ADD LINK TO FLEX GW e FLexKey**
-**ADD LINK TO PLUG**
-
 JEMMA is a ZigBee Home Automation 1.2 profile compliant energy monitoring and control centralized solution for domestic use. It has been developed by [Telecom Italia](http://www.telecomitalia.com/) with the [Energy@Home](http://www.energy-home.it/) no-profit association.
 
 Install it on a Flex Gateway (or on your own pc using a Flexkey) to start taking advantage of this platform.  Your ZigBee certified white goods and home devices will start to communicate and interact each other, letting you enjoy the smart home eco-system of the future.
