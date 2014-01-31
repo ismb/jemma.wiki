@@ -7,7 +7,7 @@
    - Activator Services  (registerService)
 	1. GatewayInterface 
 	     Endpoint for Interacting with the GAL device like Events, Nodes, Discovery.			
-   - Refrenced Services (ServiceTracker, getServiceReference or OSGI_INF)
+   - Referenced Services (ServiceTracker, getServiceReference or OSGI_INF)
 	     1. Gateway Interface
 	     2. iGAL
 	3. Configuration Parameters
@@ -31,21 +31,18 @@
 	      18. CONNECTION_TIMEOUT = "it.telecomitalia.zgd.connection-timeout"
  		 
 # 2. [jemma.osgi.utils]
-	- Declarative Service (OSGI-INF)
-		- None
-	- Activator
-		 1. ExecutorObject
-				is used to manage scheduled future Tasks
-		 2. DateTimeObject
-			Is used to manage the system clock.
-	
-	- Refrenced Services (ServiceTracker, getServiceReference or OSGI_INF)
-		None
+   - Declarative Service (OSGI-INF)
+        None
+   - Activator
+	 1. ExecutorObject
+	     is used to manage scheduled future Tasks
+	 2. DateTimeObject
+	     Is used to manage the system clock.	
+	- Referenced Services (ServiceTracker, getServiceReference or OSGI_INF)
+	     None
 	- Configuration Parameters
-		None
-######################################################		
-		
-[3.] - #Bundle  [jemma.osgi.javagal]
+	     None
+# 3. [jemma.osgi.javagal]
 	- Declarative Service (OSGI-INF)
 		- None
 	- Activator
