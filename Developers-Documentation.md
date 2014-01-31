@@ -1,12 +1,14 @@
+# Documentation
+
+- [What is JEMMA](https://github.com/ismb/jemma/wiki/WhatIsJemma)
+- [The JEMMA SW Architecture and ToolChain](SWArch)
+- The Current [list of bundles](Bundles)
+
 # HowTOs and Tutorials
 
 - [**How-to** get JEMMA source code and run it on Eclipse PDE](JemmaOnEclipse)
-- [The Hello Jemma **Tutorial**](Tutorial-HelloJemma)
-
-# Documentation
-
-- [The JEMMA SW Architecture and ToolChain](SWArch)
-- The Current [list of bundles](Bundles)
+- [Howto: run Jemma with Flexkey and Flexplug on your own PC](RunOnPc)
+- [F.A.Q.s](https://github.com/ismb/jemma/wiki/F.A.Q.s)
 
 # Collaboration
 
