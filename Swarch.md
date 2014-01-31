@@ -1,4 +1,4 @@
-1. [jemma.osgi.zgd]
+# 1. [jemma.osgi.zgd]
    - Declarative Service (OSGI-INF)
    	1. EquinoxZgdCommandProvider 
 	     Used to extend the command lines for OSGi (ZigBee Gateway commands)
@@ -29,9 +29,8 @@
 	      16. FACTORY_IMPLEMENTATION_CLASS = "it.telecomitalia.zgd.factory-implementation-class"
 	      17. ENABLE_RESTLET_CONSOLE = "it.telecomitalia.zgd.enable-restlet-console"
 	      18. CONNECTION_TIMEOUT = "it.telecomitalia.zgd.connection-timeout"
-######################################################			 
-			 
-[2.] - #Bundle  [jemma.osgi.utils]
+ 		 
+# 2. [jemma.osgi.utils]
 	- Declarative Service (OSGI-INF)
 		- None
 	- Activator
