@@ -44,37 +44,37 @@
 	     None
 
 # 3. [jemma.osgi.javagal]
-	- Declarative Service (OSGI-INF)
-		- None
-	- Activator
-		 1. GatewayInterface
-				Endpoint for Interacting with the GAL device like Events, Nodes, Discovery.
-		 2. GalExtenderProxyFactory
-			Is used to manage the system clock.
+   - Declarative Service (OSGI-INF)
+	None
+   - Activator
+	1. GatewayInterface
+		Endpoint for Interacting with the GAL device like Events, Nodes, Discovery.
+	2. GalExtenderProxyFactory
+	     Is used to manage the system clock.
 	
-	- Refrenced Services (ServiceTracker, getServiceReference or OSGI_INF)
+	- Referenced Services (ServiceTracker, getServiceReference or OSGI_INF)
 		None
 	- Configuration Parameters
-		- GatewayProperties.ZGD_DONGLE_URI_PROP_NAME
-		- GatewayProperties.ZGD_DONGLE_SPEED_PROP_NAME
-		- GatewayProperties.ZGD_DONGLE_TYPE_PROP_NAME
-		- GATEWAY_NAMESPACE = "it.telecomitalia.zgd.gateway-namespace"
-        - REST_NAMESPACE = "it.telecomitalia.zgd.rest-namespace"
-        - GATEWAY_NAMESPACE_PREFIX = "it.telecomitalia.zgd.gateway-prefix"
-        - REST_NAMESPACE_PREFIX = "it.telecomitalia.zgd.rest-prefix"
-        - GATEWAY_ROOT_URI = "it.telecomitalia.zgd.gateway-root"
-        - NETWORK_RESOURCES_URI = "it.telecomitalia.zgd.network-resources"
-        - LOCAL_PORT = "it.telecomitalia.zgd.local-port"
-        - LOCAL_ADDRESS = "it.telecomitalia.zgd.local-address"
-        - PUBLIC_ADDRESS_RESOLUTION = "it.telecomitalia.zgd.public-address-resolution"
-        - USE_PUBLIC_ADDRESS_RESOLUTION = "it.telecomitalia.zgd.use-public-address-resolution"
-        - FACTORY_IMPLEMENTATION_CLASS = "it.telecomitalia.zgd.factory-implementation-class"
-        - ENABLE_RESTLET_CONSOLE = "it.telecomitalia.zgd.enable-restlet-console"
-        - CONNECTION_TIMEOUT = "it.telecomitalia.zgd.connection-timeout"
-        - ZGD_DONGLE_URI_PROP_NAME = "zgd.dongle.uri"
-        - ZGD_DONGLE_TYPE_PROP_NAME = "zgd.dongle.type"
-        - ZGD_DONGLE_SPEED_PROP_NAME = "zgd.dongle.speed"
-        - ZGD_DEBUG_PROP_NAME = "zgd.log.debug"
+	      1. GatewayProperties.ZGD_DONGLE_URI_PROP_NAME
+	      2. GatewayProperties.ZGD_DONGLE_SPEED_PROP_NAME
+	      3. GatewayProperties.ZGD_DONGLE_TYPE_PROP_NAME
+	      4. GATEWAY_NAMESPACE = "it.telecomitalia.zgd.gateway-namespace"
+	      5. REST_NAMESPACE = "it.telecomitalia.zgd.rest-namespace"
+	      6. GATEWAY_NAMESPACE_PREFIX = "it.telecomitalia.zgd.gateway-prefix"
+	      7. REST_NAMESPACE_PREFIX = "it.telecomitalia.zgd.rest-prefix"
+	      8. GATEWAY_ROOT_URI = "it.telecomitalia.zgd.gateway-root"
+	      9. NETWORK_RESOURCES_URI = "it.telecomitalia.zgd.network-resources"
+	      10. LOCAL_PORT = "it.telecomitalia.zgd.local-port"
+	      11. LOCAL_ADDRESS = "it.telecomitalia.zgd.local-address"
+	      12. PUBLIC_ADDRESS_RESOLUTION = "it.telecomitalia.zgd.public-address-resolution"
+	      13. USE_PUBLIC_ADDRESS_RESOLUTION = "it.telecomitalia.zgd.use-public-address-resolution"
+	      14. FACTORY_IMPLEMENTATION_CLASS = "it.telecomitalia.zgd.factory-implementation-class"
+	      15. ENABLE_RESTLET_CONSOLE = "it.telecomitalia.zgd.enable-restlet-console"
+	      16. CONNECTION_TIMEOUT = "it.telecomitalia.zgd.connection-timeout"
+	      17. ZGD_DONGLE_URI_PROP_NAME = "zgd.dongle.uri"
+	      18. ZGD_DONGLE_TYPE_PROP_NAME = "zgd.dongle.type"
+	      19. ZGD_DONGLE_SPEED_PROP_NAME = "zgd.dongle.speed"
+	      20. ZGD_DEBUG_PROP_NAME = "zgd.log.debug"
 ######################################################		
 		
 [4.] - #Bundle  [jemma.osgi.javagal.rest]
