@@ -78,16 +78,15 @@
 		
 # 4. [jemma.osgi.javagal.rest]
 	- Declarative Service (OSGI-INF)
-		- None
+	     None
 	- Activator
-		None
+	     None
 	- Refrenced Services (ServiceTracker, getServiceReference or OSGI_INF)
-		- GatewayInterfaceFactoryTracker [ServiceTracker]
+	     - GatewayInterfaceFactoryTracker [ServiceTracker]
 	- Configuration Parameters
-		None
-######################################################		
+	      None
 		
-[5.] - #Bundle [jemma.osgi.device.zgd]
+# 5. [jemma.osgi.device.zgd]
 	- Declarative Service (OSGI-INF)
 		- GalProcess  
 			Spawn the gal process and control it
@@ -96,26 +95,25 @@
 	- Refrenced Services (ServiceTracker, getServiceReference or OSGI_INF)
 		- None
 	- Configuration Parameters
-		- os.name
-		- os.arch
-		- ZGD_WSNC_URL_PROP_NAME = "zgd.wsnc.uri"
-        - DEFAULT_ZGD_WSNC_URL_PROP = "http://163.162.180.176:8080";
-        - ZGD_DONGLE_URI_PROP_NAME = "zgd.dongle.uri"
-        - ZGD_DONGLE_TYPE_PROP_NAME = "zgd.dongle.type"
-        - ZGD_DONGLE_SPEED_PROP_NAME = "zgd.dongle.speed"
-        - ZGD_DEBUG_PROP_NAME = "zgd.log.debug"
-        - ZGD_SECURITY_PROP_NAME = "zgd.security"
-        - ZGD_SECURITY_WATCHDOG_TIME_NAME = "zgd.watchdog"
-        - ZGD_WSNC_ID_PROP_NAME = "zgd.wsnc.id"
-        - PROP_ZGD_PORT = "zgd.port"
-        - PROP_ZGD_CHANNEL = "zgd.channel"
-        - String PROP_ZGD_AUTODISCOVERY = "zgd.autodiscovery"
-		- FRAGMENT_BUNDLES_PREFIX = "org.energy_home.jemma.osgi.zgd"
-		- DEFAULT_ZGD_DONGLE_TYPE_PROP = "ezsp"
-        - DEFAULT_ZGD_DONGLE_SPEED_PROP = 115200
-        - DEFAULT_ZGD_SECURITY = true
-        - DEFAULT_ZGD_AUTODISCOVERY = true
-######################################################		
+	      1. os.name
+	      2. os.arch
+	      3. ZGD_WSNC_URL_PROP_NAME = "zgd.wsnc.uri"
+	      4. DEFAULT_ZGD_WSNC_URL_PROP = "http://163.162.180.176:8080";
+	      5. ZGD_DONGLE_URI_PROP_NAME = "zgd.dongle.uri"
+	      6. ZGD_DONGLE_TYPE_PROP_NAME = "zgd.dongle.type"
+	      7. ZGD_DONGLE_SPEED_PROP_NAME = "zgd.dongle.speed"
+	      8. ZGD_DEBUG_PROP_NAME = "zgd.log.debug"
+	      9. ZGD_SECURITY_PROP_NAME = "zgd.security"
+	      10. ZGD_SECURITY_WATCHDOG_TIME_NAME = "zgd.watchdog"
+	      11. ZGD_WSNC_ID_PROP_NAME = "zgd.wsnc.id"
+	      12. PROP_ZGD_PORT = "zgd.port"
+	      13. PROP_ZGD_CHANNEL = "zgd.channel"
+	      14. String PROP_ZGD_AUTODISCOVERY = "zgd.autodiscovery"
+	      15. FRAGMENT_BUNDLES_PREFIX = "org.energy_home.jemma.osgi.zgd"
+	      16. DEFAULT_ZGD_DONGLE_TYPE_PROP = "ezsp"
+	      17. DEFAULT_ZGD_DONGLE_SPEED_PROP = 115200
+	      18. DEFAULT_ZGD_SECURITY = true
+	      19. DEFAULT_ZGD_AUTODISCOVERY = true
 		
 [6.] - #Bundle  [jemma.osgi.ah.zigbee]
 	- Declarative Service (OSGI-INF)
