@@ -1,13 +1,13 @@
 # 1. [jemma.osgi.zgd]
-   - Declarative Service (OSGI-INF)
+	- Declarative Service (OSGI-INF)
    	1. EquinoxZgdCommandProvider 
 	     Used to extend the command lines for OSGi (ZigBee Gateway commands)
         2. GatewayActivator
 	     Manage and Register The  GatewayInterface.			
-   - Activator Services  (registerService)
+	- Activator Services  (registerService)
 	1. GatewayInterface 
 	     Endpoint for Interacting with the GAL device like Events, Nodes, Discovery.			
-   - Referenced Services (ServiceTracker, getServiceReference or OSGI_INF)
+	- Referenced Services (ServiceTracker, getServiceReference or OSGI_INF)
 	     1. Gateway Interface
 	     2. iGAL
 	3. Configuration Parameters
