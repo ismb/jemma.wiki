@@ -1,4 +1,4 @@
-### ## # ** This WIKI is under construction and it will be periodically updated based on the user's questions **
+*This WIKI is under construction and it will be periodically updated based on the user's questions*
 
 * Why the JavaGAL bundle does not start with the parameters set in config.properties (/src/main/resources/)?
 
