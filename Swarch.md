@@ -15,22 +15,20 @@
 	      2. jgal.debug
 	      3. zgd.port
 	      4. GATEWAY_ROOT_URI
-	      5. osgi.command.scope			
-	- Configuration Parameters
-		- GatewayProperties 
-			 1.  GATEWAY_NAMESPACE = "it.telecomitalia.zgd.gateway-namespace"
-			 2.  REST_NAMESPACE = "it.telecomitalia.zgd.rest-namespace"
-			 3.  GATEWAY_NAMESPACE_PREFIX = "it.telecomitalia.zgd.gateway-prefix"
-			 4.  REST_NAMESPACE_PREFIX = "it.telecomitalia.zgd.rest-prefix"
-			 5.  GATEWAY_ROOT_URI = "it.telecomitalia.zgd.gateway-root"
-			 6.  NETWORK_RESOURCES_URI = "it.telecomitalia.zgd.network-resources"
-			 7.  LOCAL_PORT = "it.telecomitalia.zgd.local-port"
-			 8.  LOCAL_ADDRESS = "it.telecomitalia.zgd.local-address"
-			 9.  PUBLIC_ADDRESS_RESOLUTION = "it.telecomitalia.zgd.public-address-resolution"
-			 10. USE_PUBLIC_ADDRESS_RESOLUTION = "it.telecomitalia.zgd.use-public-address-resolution"
-			 11. FACTORY_IMPLEMENTATION_CLASS = "it.telecomitalia.zgd.factory-implementation-class"
-			 12. ENABLE_RESTLET_CONSOLE = "it.telecomitalia.zgd.enable-restlet-console"
-			 13. CONNECTION_TIMEOUT = "it.telecomitalia.zgd.connection-timeout"
+	      5. osgi.command.scope					
+	      6. GATEWAY_NAMESPACE = "it.telecomitalia.zgd.gateway-namespace"
+	      7. REST_NAMESPACE = "it.telecomitalia.zgd.rest-namespace"
+	      8. GATEWAY_NAMESPACE_PREFIX = "it.telecomitalia.zgd.gateway-prefix"
+	      9. REST_NAMESPACE_PREFIX = "it.telecomitalia.zgd.rest-prefix"
+	      10. GATEWAY_ROOT_URI = "it.telecomitalia.zgd.gateway-root"
+	      11. NETWORK_RESOURCES_URI = "it.telecomitalia.zgd.network-resources"
+	      12. LOCAL_PORT = "it.telecomitalia.zgd.local-port"
+	      13. LOCAL_ADDRESS = "it.telecomitalia.zgd.local-address"
+	      14. PUBLIC_ADDRESS_RESOLUTION = "it.telecomitalia.zgd.public-address-resolution"
+	      15. USE_PUBLIC_ADDRESS_RESOLUTION = "it.telecomitalia.zgd.use-public-address-resolution"
+	      16. FACTORY_IMPLEMENTATION_CLASS = "it.telecomitalia.zgd.factory-implementation-class"
+	      17. ENABLE_RESTLET_CONSOLE = "it.telecomitalia.zgd.enable-restlet-console"
+	      18. CONNECTION_TIMEOUT = "it.telecomitalia.zgd.connection-timeout"
 ######################################################			 
 			 
 [2.] - #Bundle  [jemma.osgi.utils]
