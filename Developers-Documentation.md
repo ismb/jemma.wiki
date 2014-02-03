@@ -4,6 +4,7 @@
 - [The JEMMA SW Architecture and ToolChain](SWArch)
 - The Current [list of bundles](Bundles)
 - [Verified Hardware](Verified-Hardware)
+- [Logging](Logging)
 
 # How-to and Tutorials
 
