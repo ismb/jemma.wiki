@@ -12,6 +12,7 @@ JEMMA adopts [OPS4J Pax Logging](https://ops4j1.jira.com/wiki/display/paxlogging
 
 ```java
 import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 public class MyClass
 {
@@ -26,6 +27,25 @@ public class MyClass
     }
 }
 ```
+
+Inside your *maven-bundle-plugin* configuration in your bundle's pom.xml 
+
+```xml
+<Import-Package> org.slf4j,
+...
+</Import-Package>
+```
+
+Dependencies in your bundle's pom.xml 
+
+```xml
+<dependency>
+	<groupId>org.slf4j</groupId>
+	<artifactId>slf4j-api</artifactId>
+	<version>${org.slf4j.version}</version>
+</dependency>
+```
+
 ## Logging conventions
 
 Logging levels have been adapted from [here](http://www.slf4j.org/api/org/apache/log4j/Level.html)
