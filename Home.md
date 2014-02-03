@@ -7,5 +7,5 @@ JEMMA stands for Java Energy ManageMent Application framework. JEMMA is a open-s
 This wiki currently hosts:
 
 - The [Documentation and HowTos](wiki/Developers-Documentation)
-- Information about [Versions](wiki/Versions)
+- Information about [Versions](https://github.com/ismb/jemma/tags)
 - Information about [Milestones](wiki/Milestones)
