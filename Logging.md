@@ -46,29 +46,31 @@ Dependencies in your bundle's pom.xml
 </dependency>
 ```
 
-## Logging conventions
+## Logging conventions and guidelines
 
 Logging levels have been adapted from [here](http://www.slf4j.org/api/org/apache/log4j/Level.html)
+
+### Overall rules
+
+- Exceptions shall be logged as in the following example
+    - ```LOG.error("Exception occurred creating OSGi service", e);```
 
 ### FATAL
 
 The FATAL level designates very severe error events that will presumably lead the full application to abort.
-Very few bundles shall use this level in JEMMA (or none).
-
-**TBD**: concrete examples in JEMMA code.
+No bundles shall use this level in JEMMA (as these errors are normally delegated to the OSGi runtime).
 
 ### ERROR
 
 The ERROR level designates error events that might still allow the application to continue running. In JEMMA this case covers error situation e.g. which prevent a bundle to start correctly.
 
 #### Examples
-**TBD**: concrete examples in JEMMA code.
 
 - Port address in use for a bundle hosting a web-service (e.g. ??)
 
 ### WARNING
 
-The WARN level designates potentially harmful or unexpected situations. In JEMMA this case, ... **TBD**.
+The WARN level designates potentially harmful or unexpected situations. In JEMMA this case, ... **TBD**. If you are not sure if a message should be error or warning, use warning. 
 
 #### Examples
 **TBD**: concrete examples in JEMMA code.
@@ -78,14 +80,16 @@ The WARN level designates potentially harmful or unexpected situations. In JEMMA
   The INFO level designates informational messages that highlight the progress of the application at coarse-grained level. In JEMMA this case, ... **TBD**.
 
 #### Examples
-**TBD**: concrete examples in JEMMA code. 
+
+- start/stop events in BundleActivator, e.g. 
+    - ```LOG.info("Bundle jemma.osgi.javagal starting");```
 
 ### DEBUG
 
 The DEBUG Level designates fine-grained informational events that are most useful to debug an application. In JEMMA this case, ... **TBD**.
 
 #### Examples
-**TBD**: concrete examples in JEMMA code.
+- Important method calls (e.g. belonging to a public Interface implemented by the current class)
 
 ### TRACE
 
