@@ -8,8 +8,24 @@ JEMMA adopts [OPS4J Pax Logging](https://ops4j1.jira.com/wiki/display/paxlogging
 
 ## Client code example
 
-**TBD**
+*SLF4J-style Example from the [OPS4J Pax Logging documentation](https://ops4j1.jira.com/wiki/display/paxlogging/How+to+use+Pax+Logging+in+my+bundles)*
 
+```java
+import org.slf4j.Logger;
+
+public class MyClass
+{
+    private static final Logger LOG = LogFactory.getLogger( MyClass.class );
+ 
+    private void treatment()
+    {
+	if( LOG.isDebugEnabled() )
+	{
+	     LOG.debug( "This is a debug message" );
+	}
+    }
+}
+```
 ## Logging conventions
 
 Logging levels have been adapted from [here](http://www.slf4j.org/api/org/apache/log4j/Level.html)
