@@ -48,7 +48,8 @@ Dependencies in your bundle's pom.xml
 
 ## Logging conventions and guidelines
 
-Logging levels have been adapted from [here](http://www.slf4j.org/api/org/apache/log4j/Level.html)
+Logging levels have been adapted from [here](http://www.slf4j.org/api/org/apache/log4j/Level.html).
+**General guideline**: log everything that is relevant, but, in doubt use the lowest level (e.g. having a lot of TRACE messages is better than having a lot of DEBUG messages).
 
 ### Overall rules
 
@@ -62,41 +63,46 @@ No bundles shall use this level in JEMMA (as these errors are normally delegated
 
 ### ERROR
 
-The ERROR level designates error events that might still allow the application to continue running. In JEMMA this case covers error situation e.g. which prevent a bundle to start correctly.
+The ERROR level designates error events that might still allow the application to continue running. In JEMMA this case covers rare error situations which do not allow the bundle to work properly.
 
 #### Examples
 
-- Port address in use for a bundle hosting a web-service (e.g. ??)
+- Port address in use for a bundle hosting a web-service.
+- ...
 
 ### WARNING
 
-The WARN level designates potentially harmful or unexpected situations. In JEMMA this case, ... **TBD**. If you are not sure if a message should be error or warning, use warning. 
+The WARN level designates potentially harmful or unexpected situations. In JEMMA warnings are used to signal potentially risky situation, but which do not interfere with the normal behavior of the bundle.
 
 #### Examples
-**TBD**: concrete examples in JEMMA code.
+
+- Configuration file not found, creating a new one
+- ...
 
 ### INFO
 
-  The INFO level designates informational messages that highlight the progress of the application at coarse-grained level. In JEMMA this case, ... **TBD**.
+The INFO level designates informational messages that highlight the progress of the application at coarse-grained level. You should think INFO as the level which is used when you are interested in looking at all bundles running together.
 
 #### Examples
 
 - start/stop events in BundleActivator, e.g. 
     - ```LOG.info("Bundle jemma.osgi.javagal starting");```
+- ...
 
 ### DEBUG
 
-The DEBUG Level designates fine-grained informational events that are most useful to debug an application. In JEMMA this case, ... **TBD**.
+The DEBUG Level designates fine-grained informational events that are most useful to debug an application. In JEMMA, it can be used to log important aspects that help understanding the status and behavior of bundle internal features.
 
 #### Examples
-- Important method calls (e.g. belonging to a public Interface implemented by the current class)
+- Important method calls (e.g. belonging to a public Interface/API implemented by the current class)
+- ...
 
 ### TRACE
 
-The TRACE Level designates finer-grained informational events than the DEBUG. In JEMMA this case, ... **TBD**.
+The TRACE Level designates finer-grained informational events than the DEBUG. In JEMMA this level should be used e.g. to outline the behavior of specific functions or internal classes. As a rule of thumb, you should always use TRACE, then, eventually, raise the level to DEBUG and above, if you think the logged info is relevant for higher levels.
 
 #### Examples
-**TBD**: concrete examples in JEMMA code.
+- ...
 
 
 
