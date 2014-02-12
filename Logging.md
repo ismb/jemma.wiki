@@ -1,4 +1,4 @@
-This page provide rule-of-thumb directives to harmonize log messages in JEMMA (*tentative release to complete the harmonization:* **v0.2**)
+This page collects rule-of-thumb directives to harmonize log messages in JEMMA (*tentative release to complete the harmonization:* **v0.2**).
 
 ## Logging framework
 
