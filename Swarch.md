@@ -1,56 +1,56 @@
 # 1. [jemma.osgi.zgd]
 	- Declarative Service (OSGI-INF)
-   	1. EquinoxZgdCommandProvider 
-	     Used to extend the command lines for OSGi (ZigBee Gateway commands)
-        2. GatewayActivator
-	     Manage and Register The  GatewayInterface.			
+	   	1. EquinoxZgdCommandProvider 
+		     Used to extend the command lines for OSGi (ZigBee Gateway commands)
+		2. GatewayActivator
+		     Manage and Register The  GatewayInterface.			
 	- Activator Services  (registerService)
-	1. GatewayInterface 
-	     Endpoint for Interacting with the GAL device like Events, Nodes, Discovery.			
+		1. GatewayInterface 
+		     Endpoint for Interacting with the GAL device like Events, Nodes, Discovery.			
 	- Referenced Services (ServiceTracker, getServiceReference or OSGI_INF)
-	     1. Gateway Interface
-	     2. iGAL
+		1. Gateway Interface
+		2. iGAL
 	3. Configuration Parameters
-	      1. PROP_ZGD_BIND_DEVICE_NAME = "it.telecomitalia.zgd.bind-device"
-	      2. jgal.debug
-	      3. zgd.port
-	      4. GATEWAY_ROOT_URI
-	      5. osgi.command.scope					
-	      6. GATEWAY_NAMESPACE = "it.telecomitalia.zgd.gateway-namespace"
-	      7. REST_NAMESPACE = "it.telecomitalia.zgd.rest-namespace"
-	      8. GATEWAY_NAMESPACE_PREFIX = "it.telecomitalia.zgd.gateway-prefix"
-	      9. REST_NAMESPACE_PREFIX = "it.telecomitalia.zgd.rest-prefix"
-	      10. GATEWAY_ROOT_URI = "it.telecomitalia.zgd.gateway-root"
-	      11. NETWORK_RESOURCES_URI = "it.telecomitalia.zgd.network-resources"
-	      12. LOCAL_PORT = "it.telecomitalia.zgd.local-port"
-	      13. LOCAL_ADDRESS = "it.telecomitalia.zgd.local-address"
-	      14. PUBLIC_ADDRESS_RESOLUTION = "it.telecomitalia.zgd.public-address-resolution"
-	      15. USE_PUBLIC_ADDRESS_RESOLUTION = "it.telecomitalia.zgd.use-public-address-resolution"
-	      16. FACTORY_IMPLEMENTATION_CLASS = "it.telecomitalia.zgd.factory-implementation-class"
-	      17. ENABLE_RESTLET_CONSOLE = "it.telecomitalia.zgd.enable-restlet-console"
-	      18. CONNECTION_TIMEOUT = "it.telecomitalia.zgd.connection-timeout"
+		1. PROP_ZGD_BIND_DEVICE_NAME = "it.telecomitalia.zgd.bind-device"
+		2. jgal.debug
+		3. zgd.port
+		4. GATEWAY_ROOT_URI
+		5. osgi.command.scope					
+		6. GATEWAY_NAMESPACE = "it.telecomitalia.zgd.gateway-namespace"
+		7. REST_NAMESPACE = "it.telecomitalia.zgd.rest-namespace"
+		8. GATEWAY_NAMESPACE_PREFIX = "it.telecomitalia.zgd.gateway-prefix"
+		9. REST_NAMESPACE_PREFIX = "it.telecomitalia.zgd.rest-prefix"
+		10. GATEWAY_ROOT_URI = "it.telecomitalia.zgd.gateway-root"
+		11. NETWORK_RESOURCES_URI = "it.telecomitalia.zgd.network-resources"
+		12. LOCAL_PORT = "it.telecomitalia.zgd.local-port"
+		13. LOCAL_ADDRESS = "it.telecomitalia.zgd.local-address"
+		14. PUBLIC_ADDRESS_RESOLUTION = "it.telecomitalia.zgd.public-address-resolution"
+		15. USE_PUBLIC_ADDRESS_RESOLUTION = "it.telecomitalia.zgd.use-public-address-resolution"
+		16. FACTORY_IMPLEMENTATION_CLASS = "it.telecomitalia.zgd.factory-implementation-class"
+		17. ENABLE_RESTLET_CONSOLE = "it.telecomitalia.zgd.enable-restlet-console"
+		18. CONNECTION_TIMEOUT = "it.telecomitalia.zgd.connection-timeout"
  		 
 # 2. [jemma.osgi.utils]
-   - Declarative Service (OSGI-INF)
-        None
-   - Activator
-	 1. ExecutorObject
-	     is used to manage scheduled future Tasks
-	 2. DateTimeObject
-	     Is used to manage the system clock.	
+	- Declarative Service (OSGI-INF)
+        	None
+	- Activator
+		 1. ExecutorObject
+		     is used to manage scheduled future Tasks
+		 2. DateTimeObject
+		     Is used to manage the system clock.	
 	- Referenced Services (ServiceTracker, getServiceReference or OSGI_INF)
 	     None
 	- Configuration Parameters
 	     None
 
 # 3. [jemma.osgi.javagal]
-   - Declarative Service (OSGI-INF)
-	None
-   - Activator
-	1. GatewayInterface
-		Endpoint for Interacting with the GAL device like Events, Nodes, Discovery.
-	2. GalExtenderProxyFactory
-	     Is used to manage the system clock.
+	- Declarative Service (OSGI-INF)
+		None
+	- Activator
+		1. GatewayInterface
+			Endpoint for Interacting with the GAL device like Events, Nodes, Discovery.
+		2. GalExtenderProxyFactory
+	     	Is used to manage the system clock.
 	
 	- Referenced Services (ServiceTracker, getServiceReference or OSGI_INF)
 		None
@@ -95,27 +95,27 @@
 	- Refrenced Services (ServiceTracker, getServiceReference or OSGI_INF)
 		- None
 	- Configuration Parameters
-	      1. os.name
-	      2. os.arch
-	      3. ZGD_WSNC_URL_PROP_NAME = "zgd.wsnc.uri"
-	      4. DEFAULT_ZGD_WSNC_URL_PROP = "http://163.162.180.176:8080";
-	      5. ZGD_DONGLE_URI_PROP_NAME = "zgd.dongle.uri"
-	      6. ZGD_DONGLE_TYPE_PROP_NAME = "zgd.dongle.type"
-	      7. ZGD_DONGLE_SPEED_PROP_NAME = "zgd.dongle.speed"
-	      8. ZGD_DEBUG_PROP_NAME = "zgd.log.debug"
-	      9. ZGD_SECURITY_PROP_NAME = "zgd.security"
-	      10. ZGD_SECURITY_WATCHDOG_TIME_NAME = "zgd.watchdog"
-	      11. ZGD_WSNC_ID_PROP_NAME = "zgd.wsnc.id"
-	      12. PROP_ZGD_PORT = "zgd.port"
-	      13. PROP_ZGD_CHANNEL = "zgd.channel"
-	      14. String PROP_ZGD_AUTODISCOVERY = "zgd.autodiscovery"
-	      15. FRAGMENT_BUNDLES_PREFIX = "org.energy_home.jemma.osgi.zgd"
-	      16. DEFAULT_ZGD_DONGLE_TYPE_PROP = "ezsp"
-	      17. DEFAULT_ZGD_DONGLE_SPEED_PROP = 115200
-	      18. DEFAULT_ZGD_SECURITY = true
-	      19. DEFAULT_ZGD_AUTODISCOVERY = true
+		1. os.name
+		2. os.arch
+		3. ZGD_WSNC_URL_PROP_NAME = "zgd.wsnc.uri"
+		4. DEFAULT_ZGD_WSNC_URL_PROP = "http://163.162.180.176:8080";
+		5. ZGD_DONGLE_URI_PROP_NAME = "zgd.dongle.uri"
+		6. ZGD_DONGLE_TYPE_PROP_NAME = "zgd.dongle.type"
+		7. ZGD_DONGLE_SPEED_PROP_NAME = "zgd.dongle.speed"
+		8. ZGD_DEBUG_PROP_NAME = "zgd.log.debug"
+		9. ZGD_SECURITY_PROP_NAME = "zgd.security"
+		10. ZGD_SECURITY_WATCHDOG_TIME_NAME = "zgd.watchdog"
+		11. ZGD_WSNC_ID_PROP_NAME = "zgd.wsnc.id"
+		12. PROP_ZGD_PORT = "zgd.port"
+		13. PROP_ZGD_CHANNEL = "zgd.channel"
+		14. String PROP_ZGD_AUTODISCOVERY = "zgd.autodiscovery"
+		15. FRAGMENT_BUNDLES_PREFIX = "org.energy_home.jemma.osgi.zgd"
+		16. DEFAULT_ZGD_DONGLE_TYPE_PROP = "ezsp"
+		17. DEFAULT_ZGD_DONGLE_SPEED_PROP = 115200
+		18. DEFAULT_ZGD_SECURITY = true
+		19. DEFAULT_ZGD_AUTODISCOVERY = true
 		
-[6.] - #Bundle  [jemma.osgi.ah.zigbee]
+# 6. - #Bundle  [jemma.osgi.ah.zigbee]
 	- Declarative Service (OSGI-INF)
 		- ZigBeeCommandProvider
 			The command lines for ZigBee Network Manager Service 
@@ -136,17 +136,18 @@
 		5. osgi.instance.area
 		6. org.osgi.service.device.Constants.DEVICE_CATEGORY,
 		7. org.osgi.service.device.Constants.DEVICE_CATEGORY= "ZigBee"
-        8. org.osgi.service.device.Constants.DEVICE_SERIAL = ieeeAddr
-        9. org.osgi.framework.Constants.SERVICE_PID = ieeeAddr
-        10. "zigbee.device.ep.id"
-        11. "zigbee.device.profile.id"
-        12. "zigbee.device.device.id"
-        13. "zigbee.device.eps"
-        14. "zigbee.device.eps.number"
+		8. org.osgi.service.device.Constants.DEVICE_SERIAL = ieeeAddr
+		9. org.osgi.framework.Constants.SERVICE_PID = ieeeAddr
+		10. "zigbee.device.ep.id"
+		11. "zigbee.device.profile.id"
+		12. "zigbee.device.device.id"
+		13. "zigbee.device.eps"
+		14. "zigbee.device.eps.number"
 		15. igbee.device.manufacturer.id"
-######################################################		
+
+
 		
-[7.] - #Bundle  [jemma.osgi.ah.zigbee.appliances.generic]
+# 7. - #Bundle  [jemma.osgi.ah.zigbee.appliances.generic]
 	- Declarative Service (OSGI-INF)
 		- None
 	- Activator
@@ -155,9 +156,8 @@
 		None
 	- Configuration Parameters
 		None
-######################################################		
-		
-[8.] - #Bundle  [jemma.osgi.ah.webui.energyathome]
+	
+# 8. - #Bundle  [jemma.osgi.ah.webui.energyathome]
 	- Declarative Service (OSGI-INF)
 		- EnergyAtHome
 		a web interface to configure appliances and the entire system
@@ -171,9 +171,10 @@
 		- it.telecomitalia.ah.energyathome.auth
 		- it.telecomitalia.ah.energyathome.https
 		
-######################################################		
+
+
 		
-[9.*] - #Bundle  [jemma.osgi.ah.m2m.device]	
+# 9. - #Bundle  [jemma.osgi.ah.m2m.device]	
 - Declarative Service (OSGI-INF)
 		- None
 	- Activator
@@ -185,9 +186,8 @@
 		None
 	- Configuration Parameters
 		None
-######################################################		
 		
-[10.] - #Bundle  [jemma.osgi.ah.io]	
+# 10. - #Bundle  [jemma.osgi.ah.io]	
 - Declarative Service (OSGI-INF)
 		- FlexGatewayButtons
 		 state machine to properly handle FlexGateway's leds
@@ -201,9 +201,10 @@
 	- Configuration Parameters
 		- osgi.command.scope
 
-######################################################		
+
+
 		
-[11.] - #Bundle  [jemma.osgi.ah.hap.client]	
+# 11. - #Bundle  [jemma.osgi.ah.hap.client]	
 - Declarative Service (OSGI-INF)
 		- HapServiceComponent
 		- HapProxy
@@ -219,9 +220,8 @@
 		- INetworkManager [OSGI_INF]
 	- Configuration Parameters
 		- 
-######################################################		
-		
-[12.] - #Bundle  [jemma.osgi.ah.hac]	
+	
+# 12. - #Bundle  [jemma.osgi.ah.hac]	
 - Declarative Service (OSGI-INF)
 		- CmaCommandProvider
 		 Commection Manager Admin Service , Home Automation Core Commands
@@ -236,22 +236,145 @@
 		- osgi.command.scope
 		- osgi.command.descriptio
 
-######################################################
+
+
+# 13. - #Bundle  [jemma.osgi.ah.greenathome]	
+- Declarative Service (OSGI-INF)
+		- ESPApplication
+		- ESPCommandProvide
+		- ESPService
+		- ESPEventsDispatcher
+		- ESPServlet
+	- Activator
+		None
+	- Refrenced Services (ServiceTracker, getServiceReference or OSGI_INF)
+		- ExecutorService [OSGI_INF]
+		- HapService [OSGI_INF]
+		- IESPEventsDispatcher[OSGI_INF]
+		- EventAdmin
+		- HttpService
+		- ESPService (in the same Bundle)
+	- Configuration Parameters
+		- it.telecomitalia.ah.test.hap.client.startTime
+		- OSGI_INSTANCE_AREA = "osgi.instance.area"
+		- OSGI_CONFIGURATION_AREA = "osgi.configuration.area"
+		- ESP_CONFIG_FILENAME = "org.energy_home.jemma.ah.eh.esp.properties"
+		- SP_SYSTEM_PROPERTY_PREFIX = "org.energy_home.jemma.ah.eh.esp."		
+		- CHECK_SUBSCRIPTIONS_ENABLED = "checkSubscriptionsEnabled"
+		- POWER_PROFILE_CLUSTER_ENABLED = "powerProfileClusterEnabled"
+		- REMOTE_HOST_ADDR = "remoteHostAddr"
+		- REMOTE_HOST_PORT = "remoteHostPort"
+		- INITIAL_TIME_PROPERTY_NAME = "initialTime"
+		- USE_LOCAL_CACHE_PROPERTY_NAME = "useLocalCache"
+		- CONTRACTUAL_POWER_THRESHOLD_PROPERTY_NAME = "contractualPowerThreshold"
+		- PEAK_PRODUCED_POWER_PROPERTY_NAME = "peakProducedPower"
+		- SMART_INFO_PID_PROPERTY_NAME = "smartInfoPid"
+
+
+# 14. - #Bundle  [ jemma.osgi.ah.felix.console.web]	
+- Declarative Service (OSGI-INF)
+		- HacWebCommandProvider
+	- Activator
+		- Servlet
+	- Refrenced Services (ServiceTracker, getServiceReference or OSGI_INF)
+		- IAppliancesProxy [OSGI_INF]
+		- INetworkManager [OSGI_INF]
+	- Configuration Parameters
+		- felix.webconsole.label
+		- felix.webconsole.title
 
 
 
+# 15. - #Bundle  [jemma.osgi.ah.energyathome]	
+- Declarative Service (OSGI-INF)
+		- ESPApplication
+		- ESPCommandProvider
+		- ESPEventsDispatcher
+		- ESPServlet
+	- Activator
+		- 
+	- Refrenced Services (ServiceTracker, getServiceReference or OSGI_INF)
+		- ExecutorService [OSGI_INF]
+		- HapService [OSGI_INF]
+		- IESPEventsDispatcher [OSGI_INF]
+		- ESPService [OSGI_INF]
+		- EventAdmin [OSGI_INF]
+		- HttpService [OSGI_INF]
+		- ESPService [OSGI_INF]
+	- Configuration Parameters
+		- 
+
+# 16. - #Bundle  [jemma.osgi.ah.configurator]	
+- Declarative Service (OSGI-INF)
+		- Configuratore
+
+	- Activator
+		- 
+	- Refrenced Services (ServiceTracker, getServiceReference or OSGI_INF)
+		- IHacService [OSGI_INF]
+		- UserAdmin [OSGI_INF]
+		- DocumentBuilderFactory [OSGI_INF]
+		- ConnectionAdminService [OSGI_INF]
+	- Configuration Parameters
+		- org.energy_home.jemma.username
+		- org.energy_home.jemma.password
 
 
+# 17. - #Bundle  [jemma.osgi.ah.app]	
+- Declarative Service (OSGI-INF)
+		- None
+
+	- Activator
+		-  EnergyAtHomeApp
+	- Refrenced Services (ServiceTracker, getServiceReference or OSGI_INF)
+		- 
+	- Configuration Parameters
 
 
+# 18. - #Bundle  [jemma.osgi.ah.adapter.http]	
+- Declarative Service (OSGI-INF)
+		- None
+
+	- Activator
+		-  EnergyAtHomeApp
+	- Refrenced Services (ServiceTracker, getServiceReference or OSGI_INF)
+		- 
+	- Configuration Parameters		- 
 
 
+# 19. - #Bundle  [jemma.osgi.ah.upnp.energyathome]	
+- Declarative Service (OSGI-INF)
+		- HacUPnPDevice
+
+	- Activator
+		-  UPnPDevice
+	- Refrenced Services (ServiceTracker, getServiceReference or OSGI_INF)
+		- 
+	- Configuration Parameters
+		- DEVICE_CATEGORY
+		- UPnP.export
+		- PRESENTATION_URLS
+		- UPnPDevice.UDN
+		- UPnPDevice.TYPE
+		- UPnPDevice.FRIENDLY_NAME
+		- UPnPDevice.MANUFACTURER
+		- UPnPDevice.MANUFACTURER_URL
+		- UPnPDevice.MODEL_DESCRIPTION
+		- UPnPDevice.MODEL_NAME
+		- UPnPDevice.MODEL_NUMBER
+		- UPnPDevice.MODEL_URL
+		- UPnPDevice.UPC
+		- UPnPDevice.SERIAL_NUMBER
+		- org.osgi.service.device.Constants.DEVICE_CATEGORY
+		- UPnPDevice.UPNP_EXPORT
 
 
+# 20. - #Bundle  [jemma.osgi.ah.webui.base]	
+- Declarative Service (OSGI-INF)
+		- WebUIComponent
 
-
-
-	* 
-
-**This WIKI is Under construction!**
-JEMMA will be officially released on Oct. 15, 2013.
+	- Activator
+		-  
+	- Refrenced Services (ServiceTracker, getServiceReference or OSGI_INF)
+		- HttpService [OSGI_INF]
+	- Configuration Parameters		 
