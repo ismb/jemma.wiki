@@ -175,7 +175,7 @@
 
 		
 # 9. - #Bundle  [jemma.osgi.ah.m2m.device]	
-- Declarative Service (OSGI-INF)
+	- Declarative Service (OSGI-INF)
 		- None
 	- Activator
 		 - M2MDeviceConfigurator
@@ -188,7 +188,7 @@
 		None
 		
 # 10. - #Bundle  [jemma.osgi.ah.io]	
-- Declarative Service (OSGI-INF)
+	- Declarative Service (OSGI-INF)
 		- FlexGatewayButtons
 		 state machine to properly handle FlexGateway's leds
 		- CedacIO
@@ -205,7 +205,7 @@
 
 		
 # 11. - #Bundle  [jemma.osgi.ah.hap.client]	
-- Declarative Service (OSGI-INF)
+	- Declarative Service (OSGI-INF)
 		- HapServiceComponent
 		- HapProxy
 	- Activator
@@ -222,7 +222,7 @@
 		- 
 	
 # 12. - #Bundle  [jemma.osgi.ah.hac]	
-- Declarative Service (OSGI-INF)
+	- Declarative Service (OSGI-INF)
 		- CmaCommandProvider
 		 Commection Manager Admin Service , Home Automation Core Commands
 		- CedacIO
@@ -239,7 +239,7 @@
 
 
 # 13. - #Bundle  [jemma.osgi.ah.greenathome]	
-- Declarative Service (OSGI-INF)
+	- Declarative Service (OSGI-INF)
 		- ESPApplication
 		- ESPCommandProvide
 		- ESPService
@@ -272,7 +272,7 @@
 
 
 # 14. - #Bundle  [ jemma.osgi.ah.felix.console.web]	
-- Declarative Service (OSGI-INF)
+	- Declarative Service (OSGI-INF)
 		- HacWebCommandProvider
 	- Activator
 		- Servlet
@@ -286,7 +286,7 @@
 
 
 # 15. - #Bundle  [jemma.osgi.ah.energyathome]	
-- Declarative Service (OSGI-INF)
+	- Declarative Service (OSGI-INF)
 		- ESPApplication
 		- ESPCommandProvider
 		- ESPEventsDispatcher
@@ -305,7 +305,7 @@
 		- 
 
 # 16. - #Bundle  [jemma.osgi.ah.configurator]	
-- Declarative Service (OSGI-INF)
+	- Declarative Service (OSGI-INF)
 		- Configuratore
 
 	- Activator
@@ -321,7 +321,7 @@
 
 
 # 17. - #Bundle  [jemma.osgi.ah.app]	
-- Declarative Service (OSGI-INF)
+	- Declarative Service (OSGI-INF)
 		- None
 
 	- Activator
@@ -332,7 +332,7 @@
 
 
 # 18. - #Bundle  [jemma.osgi.ah.adapter.http]	
-- Declarative Service (OSGI-INF)
+	- Declarative Service (OSGI-INF)
 		- None
 
 	- Activator
@@ -343,7 +343,7 @@
 
 
 # 19. - #Bundle  [jemma.osgi.ah.upnp.energyathome]	
-- Declarative Service (OSGI-INF)
+	- Declarative Service (OSGI-INF)
 		- HacUPnPDevice
 
 	- Activator
@@ -370,7 +370,7 @@
 
 
 # 20. - #Bundle  [jemma.osgi.ah.webui.base]	
-- Declarative Service (OSGI-INF)
+	- Declarative Service (OSGI-INF)
 		- WebUIComponent
 
 	- Activator
