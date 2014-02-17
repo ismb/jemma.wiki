@@ -1,8 +1,3 @@
-### Gateways
-
-| Name | Vendor | Description | Link | Notes |
-
-
 ### ZigBee Dongles
 
 | Name | Vendor | Description | Link | Notes |
