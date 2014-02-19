@@ -14,7 +14,7 @@ This wiki currently hosts:
 - The current list of open issues [Issue Tracker on github](https://github.com/ismb/jemma/issues)
 - The JEMMA [General Mailing list](https://groups.google.com/forum/#!forum/jemma-general)
 	- (click [here](https://groups.google.com/forum/#!forum/jemma-general/join) to subscribe)
-- JEMMA-related [Thesis Ideas](Thesis Ideas)
+- JEMMA's [Small projects/Thesis ideas](Thesis Ideas) page
 
 ## Work in progress
 - [Logging](Logging)
