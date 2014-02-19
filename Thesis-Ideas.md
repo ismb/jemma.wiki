@@ -13,6 +13,5 @@ If you belong to **a research group** interested in technologies and services fo
 | **Keywords** | Unit/Integration Testing, System Testing, ZigBee Home automation |
 | **Prerequisites** | Good knowledge and some experience with Java, [Software Testing](http://en.wikipedia.org/wiki/Software_testing) concepts and technologies. Knowledge of OSGi, ZigBee is a plus. |
 | **Proposed by** | [ISMB](http://www.ismb.it) |
-| **Contact** | [JEMMA Development team](mailto:jemma-developers@googlegroups.com) |
-
+| **Contact** | [JEMMA Development team](mailto:jemma-developers@googlegroups.com?subject=Inquiry about JEMMA-01) |
 
