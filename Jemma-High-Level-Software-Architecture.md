@@ -1,4 +1,5 @@
-# Jemma High Level Software Architecture
+
+
 ![Software Architecture ](img/Swarch.jpg)
 <!--<img src="img/Swarch.jpg" alt="Software Architecture" width="600px"/>-->
 
