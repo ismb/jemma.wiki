@@ -1,3 +1,12 @@
+# Jemma High Level Software Architecture
+![Software Architecture ](img/Swarch.jpg)
+<!--<img src="img/Swarch.jpg" alt="Software Architecture" width="600px"/>-->
+
+The Figure illustrates the overall software architecture of the Jemma framework. Jemma is an OSGi based implementation which composites of several bundles and the interaction among these bundles are performed through providing and consuming services. Thus, the Jemma architecture is highly modular with clearly defined interfaces. 
+The key bundles (include JavaGAL , ah.zigbee (Zigbee Network Manager), ah.hac (Home Automation Core), and Greenathome Appliance Broker) work together to implement the Energy@home specifications for energy monitoring and management application.  In addition, the privacy protection is considered an important aspect of the Jemma which is managed through UserAdmin OSGi Standard service.
+
+
+
 # 1. [jemma.osgi.zgd]
 	- Declarative Service (OSGI-INF)
 	   	1. EquinoxZgdCommandProvider 
