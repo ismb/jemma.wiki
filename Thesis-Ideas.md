@@ -9,6 +9,7 @@ List of proposals:
 - [System Testing for heterogeneous Home Automation solutions: a real-world case](#testing)
 
 ***
+## Proposals details
 
 | Thesis title | <a name="testing">System Testing for heterogeneous Home Automation solutions: a real-world case</a> |
 |:-------------:|:-------------|
