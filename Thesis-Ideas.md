@@ -6,9 +6,13 @@ If you belong to **a research group** interested in technologies and services fo
 
 Index:
 
-- [System Testing for heterogeneous Home Automation solutions: a real-world case](#JEMMA-01)
+- [**JEMMA-01** - System Testing for heterogeneous Home Automation solutions: a real-world case](#JEMMA-01)
+- [**JEMMA-02** - Integration of new commercial devices into JEMMA](#JEMMA-02)
+- [**JEMMA-03** - Device Communication Technology Abstraction Layer](#JEMMA-03)
+- [**JEMMA-04** - Device Data Model Layer](#JEMMA-04)
+- [**JEMMA-05** - Integration of JEMMA with IFTTT](#JEMMA-05)
+- [**JEMMA-XX** - Template for new proposals](#JEMMA-XX)
 
-***
 ## Proposals details
 
 | Thesis title | <a name="JEMMA-01">System Testing for heterogeneous Home Automation solutions: a real-world case</a> |
@@ -20,3 +24,59 @@ Index:
 | **Proposed by** | [ISMB](http://www.ismb.it) |
 | **Contact** | [JEMMA Development team](mailto:jemma-developers@googlegroups.com?subject=Inquiry about JEMMA-01) |
 
+***
+
+| Thesis title | <a name="JEMMA-02">Integration of new commercial devices into JEMMA</a> |
+|:-------------:|:-------------|
+| **Reference** | **JEMMA-02** |
+| **Description** | JEMMA is deployed in homes and must inter-operate reliably with a large number of heterogeneous devices implementing parts of the ZigBee standard. The objective of this thesis is to integrate into the Jemma framework new devices which are already commercially available, such as Light sensors, Presence sensors, Thermostat device, etc. The thesis will require both the implementation of the messages exchanged over the ZigBee radio (i.e. ZigBee clusters) and the proper integration at an  application layer. |
+| **Keywords** | ZigBee Home Automation |
+| **Prerequisites** | Suitable for students in: Computer Science, Computer Engineering or similar. Good knowledge and some experience with Java. Knowledge of OSGi, ZigBee is a plus. |
+| **Proposed by** | [*Telecom Italia*](http://www.telecomitalia.it/) |
+| **Contact** | [JEMMA Development team](mailto:jemma-developers@googlegroups.com?subject=Inquiry about JEMMA-02) |
+
+***
+
+| Thesis title | <a name="JEMMA-03">Device Communication Technology Abstraction Layer</a> |
+|:-------------:|:-------------|
+| **Reference** | **JEMMA-03** |
+| **Description** | The goal of this thesis is to design and implement a software layer that abstracts the JEMMA application from the device communication technology (e.g. WiFi vs ZigBee vs Bluetooth). |
+| **Keywords** | ZigBee Home Automation |
+| **Prerequisites** | Suitable for students in: Computer Science, Computer Engineering or similar. Good knowledge and some experience with Java and OSGi. Knowledge of ZigBee is a plus. |
+| **Proposed by** | [*Telecom Italia*](http://www.telecomitalia.it/) |
+| **Contact** | [JEMMA Development team](mailto:jemma-developers@googlegroups.com?subject=Inquiry about JEMMA-03) |
+
+***
+
+| Thesis title | <a name="JEMMA-04">Device Data Model Layer</a> |
+|:-------------:|:-------------|
+| **Reference** | **JEMMA-04** |
+| **Description** | The goal of this thesis is to design and implement a software layer that implements the data model of Energy@home (see [here](http://www.energy-home.it/Documents/2014-02-dm/E@h_data_model_v0.9.pdf)) |
+| **Keywords** | Data Models, ZigBee HA |
+| **Prerequisites** | Suitable for students in: Computer Science, Computer Engineering or similar. Good knowledge and some experience with Java and OSGi. Knowledge of ZigBee is a plus. |
+| **Proposed by** | [*Telecom Italia*](http://www.telecomitalia.it/) |
+| **Contact** | [JEMMA Development team](mailto:jemma-developers@googlegroups.com?subject=Inquiry about JEMMA-04) |
+
+***
+
+| Thesis title | <a name="JEMMA-05">Integration of JEMMA with IFTTT</a> |
+|:-------------:|:-------------|
+| **Reference** | **JEMMA-05** |
+| **Description** | The goal of this thesis is to design and implement a proper integration of JEMMA with the [IFTTT service](https://ifttt.com/). IFTTT (short for "If This Then That") is a service that enables users to connect different web applications (e.g., Facebook, Evernote, Weather, Dropbox, etc.) together through simple conditional statements known as "Recipes". IFTTT enables users to create and share "Recipes" that fit the simple statement: "if this then that". |
+| **Keywords** | IFTTT|
+| **Prerequisites** | Suitable for students in: Computer Science, Computer Engineering or similar. Good knowledge and some experience with Java and OSGi. Knowledge of ZigBee is a plus. |
+| **Proposed by** | [*Telecom Italia*](http://www.telecomitalia.it/) |
+| **Contact** | [JEMMA Development team](mailto:jemma-developers@googlegroups.com?subject=Inquiry about JEMMA-05) |
+
+***
+
+| Thesis title | <a name="JEMMA-XX">Template for new proposals</a> |
+|:-------------:|:-------------|
+| **Reference** | **JEMMA-XX** |
+| **Description** | *TBD* |
+| **Keywords** | *TBD* |
+| **Prerequisites** | *TBD* |
+| **Proposed by** | [*TBD*](http://www.foo.bar) |
+| **Contact** | [JEMMA Development team](mailto:jemma-developers@googlegroups.com?subject=Inquiry about JEMMA-XX) |
+
+***
