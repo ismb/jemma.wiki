@@ -13,7 +13,7 @@ Ps. please make a separate pull request for each reviewed bundle!
 |org.energy-home.jemma.osgi.ah.felix.console.web|1.0.9|- | not-started |
 |org.energy-home.jemma.osgi.ah.greenathome|2.1.19| **INTECS** | not-started |
 |org.energy-home.jemma.osgi.ah.hac|3.1.3| **GEMINO**| on-going |
-|org.energy-home.jemma.osgi.ah.hac.lib|3.1.4| **GEMINO** | not-started |
+|org.energy-home.jemma.osgi.ah.hac.lib|3.1.4| **GEMINO** | on-going |
 |org.energy-home.jemma.osgi.ah.hap.client|1.2.13|- | not-started |
 |org.energy-home.jemma.osgi.ah.io|1.0.16|- | not-started |
 |org.energy-home.jemma.osgi.ah.m2m.device|1.2.13|- | not-started |
