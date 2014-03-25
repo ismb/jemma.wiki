@@ -11,7 +11,7 @@ Index:
 - [**JEMMA-03** - Device Communication Technology Abstraction Layer](#JEMMA-03)
 - [**JEMMA-04** - Device Data Model Layer](#JEMMA-04)
 - [**JEMMA-05** - Integration of JEMMA with IFTTT](#JEMMA-05)
-- [**JEMMA-06** - Developing a mobile appliction for Jemma](#JEMMA-06)
+- [**JEMMA-06** - Developing a mobile application for Jemma](#JEMMA-06)
 - [**JEMMA-XX** - Template for new proposals](#JEMMA-XX)
 
 ## Proposals details
@@ -72,7 +72,7 @@ Index:
 
 ***
 
-| Thesis title | <a name="JEMMA-06">TDeveloping a mobile appliction for Jemma</a> |
+| Thesis title | <a name="JEMMA-06">Developing a mobile application for Jemma</a> |
 |:-------------:|:-------------|
 | **Reference** | **JEMMA-06** |
 | **Description** | The goal of this thesis is to develop a mobile application able to interface with JEMMA and Energy@Home world. JEMMA is the access point of your smart home and this application wants to be a easy to use tool to control and monitoring of its smart devices The mobile application may be developed in one of the following platform: Android, iOS, Windows CE |
