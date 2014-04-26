@@ -24,7 +24,7 @@ Ps. please make a separate pull request for each reviewed bundle!
 |org.energy-home.jemma.osgi.ah.zigbee|2.1.26|- | not-started |
 |org.energy-home.jemma.osgi.ah.zigbee.appliances.generic|1.0.2 |- | not-started |
 |org.energy-home.jemma.osgi.device.zgd|1.1.15|- | not-started |
-|org.energy-home.jemma.osgi.javagal|2.0.0| **ISMB** | on-going |
+|org.energy-home.jemma.osgi.javagal|2.0.0| **ISMB** | **Completed ** on *logging-refactoring* |
 |org.energy-home.emma.osgi.javagal.rest|1.0.0| **ISMB** | not-started |
 |org.energy-home.jemma.osgi.utils|1.0.6| - | not-started |
 |org.energy-home.jemma.osgi.zgd|1.4.1|- | not-started |
