@@ -18,13 +18,13 @@ Ps. please make a separate pull request for each reviewed bundle!
 |org.energy-home.jemma.osgi.ah.io|1.0.16|- | not-started |
 |org.energy-home.jemma.osgi.ah.m2m.device|1.2.13|- | not-started |
 |org.energy-home.jemma.osgi.ah.upnp.energyathome|1.0.1|- | not-started |
-|org.energy-home.jemma.osgi.ah.webui.base|2.0.12| **ISMB** | not-started |
+|org.energy-home.jemma.osgi.ah.webui.base|2.0.12| **ISMB** | ongoing |
 |org.energy-home.jemma.osgi.ah.webui.energyathome.demo|1.0.44| **INTECS** | not-started |
 |org.energy-home.jemma.osgi.ah.webui.energyathome.ekitchen|1.0.44| - | not-started |
 |org.energy-home.jemma.osgi.ah.zigbee|2.1.26|- | not-started |
 |org.energy-home.jemma.osgi.ah.zigbee.appliances.generic|1.0.2 |- | not-started |
 |org.energy-home.jemma.osgi.device.zgd|1.1.15|- | not-started |
 |org.energy-home.jemma.osgi.javagal|2.0.0| **ISMB** | **Completed** on *logging-refactoring* |
-|org.energy-home.emma.osgi.javagal.rest|1.0.0| **ISMB** | not-started |
+|org.energy-home.emma.osgi.javagal.rest|1.0.0| **ISMB** | ongoing |
 |org.energy-home.jemma.osgi.utils|1.0.6| - | not-started |
 |org.energy-home.jemma.osgi.zgd|1.4.1|- | not-started |
