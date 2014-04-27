@@ -7,7 +7,7 @@ Ps. please make a separate pull request for each reviewed bundle!
 | Bundle name | version | responsible | status |
 |-------------|-------------:|:----:|:----:|
 |org.energy-home.jemma.osgi.ah.adapter.http|2.0.2| **ISMB** | **Completed** on *logging-refactoring*  |
-|org.energy-home.jemma.osgi.ah.app|3.3.0| **ISMB**  | on-going |
+|org.energy-home.jemma.osgi.ah.app|3.3.0| **ISMB**  | **Completed** on *logging-refactoring* (none needed) |
 |org.energy-home.jemma.osgi.ah.configurator|1.0.7| **ISMB**  | on-going |
 |org.energy-home.jemma.osgi.ah.energyathome|2.2.23|- | not-started |
 |org.energy-home.jemma.osgi.ah.felix.console.web|1.0.9|- | not-started |
