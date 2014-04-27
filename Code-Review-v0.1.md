@@ -8,13 +8,13 @@ Ps. please make a separate pull request for each reviewed bundle!
 |-------------|-------------:|:----:|:----:|
 |org.energy-home.jemma.osgi.ah.adapter.http|2.0.2| **ISMB** | **Completed** on *logging-refactoring*  |
 |org.energy-home.jemma.osgi.ah.app|3.3.0| **ISMB**  | **Completed** on *logging-refactoring* (none needed) |
-|org.energy-home.jemma.osgi.ah.configurator|1.0.7| **ISMB**  | on-going |
-|org.energy-home.jemma.osgi.ah.energyathome|2.2.23|- | not-started |
-|org.energy-home.jemma.osgi.ah.felix.console.web|1.0.9|- | not-started |
+|org.energy-home.jemma.osgi.ah.configurator|1.0.7| **ISMB**  | **Completed** on *logging-refactoring* |
+|org.energy-home.jemma.osgi.ah.energyathome|2.2.23|**ISMB** | on-going |
+|org.energy-home.jemma.osgi.ah.felix.console.web|1.0.9| **ISMB** | on-going |
 |org.energy-home.jemma.osgi.ah.greenathome|2.1.19| **INTECS** | not-started |
 |org.energy-home.jemma.osgi.ah.hac|3.1.3| **GEMINO**| on-going |
 |org.energy-home.jemma.osgi.ah.hac.lib|3.1.4| **GEMINO** | on-going |
-|org.energy-home.jemma.osgi.ah.hap.client|1.2.13|- | not-started |
+|org.energy-home.jemma.osgi.ah.hap.client|1.2.13| **ISMB** | on-going |
 |org.energy-home.jemma.osgi.ah.io|1.0.16|- | not-started |
 |org.energy-home.jemma.osgi.ah.m2m.device|1.2.13|- | not-started |
 |org.energy-home.jemma.osgi.ah.upnp.energyathome|1.0.1|- | not-started |
