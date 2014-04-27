@@ -2,7 +2,6 @@
 
 ### Allocations
 
-Ps. please make a separate pull request for each reviewed bundle!
 
 | Bundle name | version | responsible | status |
 |-------------|-------------:|:----:|:----:|
