@@ -17,5 +17,9 @@ This wiki currently hosts:
 - JEMMA's [Small projects/Thesis ideas](Thesis Ideas) page
 
 ## Work in progress
+
+- [Milestone 0.9 Refactoring](M0.9-Refactoring)
+
+## Notes about Old/Completed activities
 - [Logging](Logging)
 - [Code-review (on v0.1)](Code Review v0.1)
