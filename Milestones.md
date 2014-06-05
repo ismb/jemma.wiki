@@ -1,4 +1,4 @@
-*Note: this page is about future JEMMA release. Refer [to this page](https://github.com/ismb/jemma/wiki/Versions) for released versions.*
+*Note: this page is about future JEMMA release. Refer [to this page](https://github.com/ismb/jemma/tags) for released versions.*
 
 - **[Milestone 0.9](https://github.com/ismb/jemma/wiki/Milestone-0.9)**
 
