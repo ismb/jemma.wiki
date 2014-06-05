@@ -15,9 +15,9 @@
 
 # Key features
 
-**Note**: design notes for version 0.9 are maintained [here](https://github.com/ismb/jemma/wiki/M0.9-Refactoring).
-
 *(High-level description of the key features planned for this milestone)*
 - Design Refactoring
 - REST API centralization
 - Architectural support for IP devices
+
+**Note**: shared design notes for version 0.9 are maintained [here](https://github.com/ismb/jemma/wiki/M0.9-Refactoring).
