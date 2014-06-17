@@ -1,9 +1,12 @@
 ##Getting devices list
 HTTP request:
+
 `GET http://localhost/devices/${device_uid}`
 
 Implementation in OSGi
-'final ServiceReference[] deviceSRefs = context.getServiceReferences(
+
+'
+final ServiceReference[] deviceSRefs = context.getServiceReferences(
 Device.class.getName(),
 '(' + Device.SERVICE_STATUS + '=' + Device.STATUS_ONLINE + ')');
 if (null == deviceSRefs) {
