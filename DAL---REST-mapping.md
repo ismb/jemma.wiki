@@ -1,1 +1,1 @@
-``http://localhost/devices
+`http://localhost/devices`
