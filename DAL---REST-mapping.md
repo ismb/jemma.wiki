@@ -8,7 +8,7 @@ Implementation in OSGi
 `
 final ServiceReference[] deviceSRefs = context.getServiceReferences(
 Device.class.getName(),
-'(' + Device.SERVICE_STATUS + '=' + Device.STATUS_ONLINE + ')');
+"(' + Device.SERVICE_STATUS + '=' + Device.STATUS_ONLINE + ')');
 if (null == deviceSRefs) {
 return; // no such services
 }
