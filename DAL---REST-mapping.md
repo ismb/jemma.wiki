@@ -5,7 +5,7 @@ HTTP request:
 
 Implementation in OSGi
 
-'
+`
 final ServiceReference[] deviceSRefs = context.getServiceReferences(
 Device.class.getName(),
 '(' + Device.SERVICE_STATUS + '=' + Device.STATUS_ONLINE + ')');
@@ -15,7 +15,7 @@ return; // no such services
 for (int i = 0; i < deviceSRefs.length; i++) {
 printDevice(deviceSRefs[i]);
 }
-'
+`
 
 Device.SERVICE_UID
 
