@@ -79,7 +79,30 @@ Index:
 | **Keywords** | ZigBee HA, Mobile Application |
 | **Prerequisites** | Suitable for students in: Computer Science, Computer Engineering or similar. Experience in developing mobile applications |
 | **Proposed by** | [*FlexGrid*](http://www.flexgrid.it),[*Cedac Software*](http://www.cedac.com/)|
-| **Contact** | [JEMMA Development team](mailto:jemma-developers@googlegroups.com?subject=Inquiry about JEMMA-XX) |
+| **Contact** | [JEMMA Development team](mailto:jemma-developers@googlegroups.com?subject=Inquiry about JEMMA06) |
+***
+
+| Thesis title | <a name="JEMMA-07">Energy@home device and data models interoperability with OpenHAB</a> |
+|:-------------:|:-------------|
+| **Reference** | **JEMMA-07** |
+| **Description** | The goal of this thesis is to integrate the main components of the JEMMA DAL (Device Abstraction Layer), namely the JavaGAL and Cluster Libraries, into [OpenHAB](http://www.openhab.org/), a well-known general-purpose, standard-agnostic middleware for home automation applications. The main expected outcome is to demonstrate an "open" rule-oriented application and GUI levaraging support of Energy@home-compliant devices as well as other COTS devices implementing various home automation protocols and standards (e.g. KNX, enOcean, Modbus, etc.) as well as providing design guidelines for analysing further convergence possibilities between JEMMA and [OpenHAB](http://www.openhab.org/).
+| **Keywords** | ZigBee HA, Mobile Application |
+| **Prerequisites** | Suitable for students in: Computer Science, Computer Engineering or similar. Experience in Java. OSGi knowledge is a plus. |
+| **Proposed by** | [*ENEL Distribuzione*](https://www.enel.it/it-IT/reti/enel_distribuzione/), [*Telecom Italia*](http://www.telecomitalia.it/), [ISMB](http://www.ismb.it)|
+| **Contact** | [JEMMA Development team](mailto:jemma-developers@googlegroups.com?subject=Inquiry about JEMMA-07) |
+
+***
+
+| Thesis title | <a name="JEMMA-08">Generalizing ZigBee stack support in standard JavaGAL components</a> |
+|:-------------:|:-------------|
+| **Reference** | **JEMMA-08** |
+| **Description** | The goal of this thesis is to extend the current support within the JEMMA JavaGAL to a number of new ZigBee stacks other than the currently supported [Freescale dongles](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=MC13226V). Examples of possible stacks and dongles to be supported include products from [TI](http://www.ti.com/tool/cc2531emk), ST(http://www.st.com/web/en/catalog/tools/FM116/SC959/SS1532/PF251361?sc=stm32w_rfcontrol), [XBee](http://www.digi.com/products/wireless-wired-embedded-solutions/zigbee-rf-modules/zigbee-mesh-module/). The work can consider performance analysis and benchmarking activities. |
+| **Keywords** | ZigBee |
+| **Prerequisites** | Suitable for students in: Computer Science, Computer Engineering, Telecommunications or similar. Experience in Java and C (for firmware activities). OSGi and ZigBee knowledge is a plus |
+| **Proposed by** | [ISMB](http://www.ismb.it)|
+| **Contact** | [JEMMA Development team](mailto:jemma-developers@googlegroups.com?subject=Inquiry about JEMMA-08) |
+
+
 ***
 
 | Thesis title | <a name="JEMMA-XX">Template for new proposals</a> |
