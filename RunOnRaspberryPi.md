@@ -32,7 +32,7 @@ Download Jemma Binary distribution for Raspberry Pi from [here](set link) and un
 Before running Jemma execute this command to avoid Core dump error  
 `ulimit -c unlimited`  
 Now you can run JEMMA by executing start.sh(if you want excute it from shell use this command `./start.sh`). If you get "permission denied" set the privileges to start.sh using this command `sudo chmod 777 start.sh` and then try again.  
-Now open your browser and visit the page **[http://localhost:8080/system/console/ah](http://localhost:8080/system/console/ah)**. You can login with these credentials:
+Now open your browser and visit the localhost of Raspberry Pi at this directory system/console/ah(**eg 192.168.0.5/system/console/ah **). You can login with these credentials:
 
 	user: admin
 	password:admin
