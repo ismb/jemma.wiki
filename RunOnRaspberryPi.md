@@ -32,12 +32,12 @@ Download Jemma Binary distribution for Raspberry Pi from [here](set link) and un
 Before running Jemma execute this command to avoid Core dump error  
 `ulimit -c unlimited`  
 Now you can run JEMMA by executing start.sh(if you want excute it from shell use this command `./start.sh`). If you get "permission denied" set the privileges to start.sh using this command `sudo chmod 777 start.sh` and then try again.  
-Now open your browser and visit the localhost of Raspberry Pi at this directory system/console/ah(eg **  192.168.0.5/system/console/ah **). You can login with these credentials:
+Now open your browser and visit the localhost of Raspberry Pi at this directory system/console/ah(eg **192.168.0.5/system/console/ah**). You can login with these credentials:
 
-	user: admin
+	user: admin 
 	password:admin
 
-**NOTE:** you can edit both port and credentials of felix web console by editing the file *configuration/config.ini* in the JEMMA distribution.
+**NOTE:** you can edit both port and credentials of felix web console by editing the file *configuration/config.ini* in the JEMMA distribution
 
 On this felix webconsole tab will let you interact with ZigBee plugs and appliances. This GUI will also let you interact with the ZigBee network to install appliances and associate plugs.
 
