@@ -13,10 +13,32 @@ Log-in Raspberry Pi, run the command for extracting jdk-8u6-linux-arm-vfp-hflt.t
 `sudo tar zxvf jdk-8u6-linux-arm-vfp-hflt.tar.gz -C /opt`  
 
 Set default java and javac to the new installed jdk8.  
-`sudo update-alternatives –install /usr/bin/javac javac /opt/jdk1.8.0/bin/javac 1`  
-`sudo update-alternatives –install /usr/bin/java java /opt/jdk1.8.0/bin/java 1`   
+`sudo update-alternatives –install /usr/bin/javac javac /opt/jdk1.8.0_06/bin/javac 1`  
+`sudo update-alternatives –install /usr/bin/java java /opt/jdk1.8.0_06/bin/java 1`   
 `sudo update-alternatives –config javac`   
 `sudo update-alternatives –config java`   
 After all, verify with the commands with -verion option.   
 `java -version`   
 `javac -version`   
+
+##Jemma execution    
+
+###Get Jemma  
+
+Download Jemma Binary distribution for Raspberry Pi from [here](set link) and unpack it.
+
+##Running Jemma  
+
+Before running Jemma execute this command to avoid Core dump error  
+`ulimit -c unlimited`  
+Now you can run JEMMA by executing start.sh(if you want excute it from shell use this command `./start.sh`). If you get "permission denied" set the privileges to start.sh using this command `sudo chmod 777 start.sh` and then try again.  
+Now open your browser and visit the page **[http://localhost:8080/system/console/ah](http://localhost:8080/system/console/ah)**. You can login with these credentials:
+
+	user: admin
+	password:admin
+
+**NOTE:** you can edit both port and credentials of felix web console by editing the file *configuration/config.ini* in the JEMMA distribution.
+
+On this felix webconsole tab will let you interact with ZigBee plugs and appliances. This GUI will also let you interact with the ZigBee network to install appliances and associate plugs.
+
+
