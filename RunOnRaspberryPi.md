@@ -1,7 +1,10 @@
 Howto: run Jemma with Flexkey and Flexplug on your own Raspberry Pi
 ===================================================================
 
-Follow istructions below to properly setup your enviroment. At the moment Jemma is tested with [Flexkey and Flexplug by FlexGrid](http://www.flexgrid.it/eng/prodotti.html), [Raspbian](http://www.raspbian.org/RaspbianImages) and Java8.
+(thanks to Fabio a.k.a. [Tinwor](https://github.com/Tinwor))
+
+This shows how to properly setup your enviroment and make JEMMA run on Raspberry PI. 
+This tutorial has been tested with [Flexkey and Flexplug by FlexGrid](http://www.flexgrid.it/eng/prodotti.html), [Raspbian](http://www.raspbian.org/RaspbianImages) and Java8 (Development environment: Ubuntu 14.04 LTS).
 
 ##Setting up Java8
 
@@ -13,7 +16,7 @@ Log-in Raspberry Pi, run the command for extracting jdk-8u6-linux-arm-vfp-hflt.t
 `sudo tar zxvf jdk-8u6-linux-arm-vfp-hflt.tar.gz -C /opt`  
 
 Set default java and javac to the new installed jdk8.
- 
+
 	 sudo update-alternatives –install /usr/bin/javac javac /opt/jdk1.8.0_06/bin/javac 1
 	 sudo update-alternatives –install /usr/bin/java java /opt/jdk1.8.0_06/bin/java 1  
 	 sudo update-alternatives –config javac
@@ -28,17 +31,22 @@ After all, verify with the commands with -version option.
 
 ###Install FlexGrid device
 
-Plug into Raspberry Pi the FlexGrid device. The Raspberry will automatically reboot, then you can get Jemma
+Plug into Raspberry Pi the FlexGrid device. For some weird reason, rhe Raspberry will automatically reboot.
+You are now ready to install Jemma.
 
 ###Get Jemma  
 
-Download Jemma Binary distribution for Raspberry Pi from [here](set link) and unpack it.
+Download Jemma Binary distribution for Raspberry Pi from [here](set link), unpack it and upload it on the Raspberry via ssh/scp e.g. into  /opt/jemma
 
 ##Running Jemma  
 
 Before running Jemma execute this command to avoid Core dump error  
 `ulimit -c unlimited`  
-Now you can run JEMMA by executing start.sh. If you get "permission denied" set the privileges to start.sh using this command `sudo chmod 777 start.sh` and then try again.  
+
+Now you can run JEMMA by executing start.sh.
+
+ If you get "permission denied" set the privileges to start.sh using this command `sudo chmod 777 start.sh` and then try again.  
+ 
 Now open your browser and visit the localhost of Raspberry Pi at this directory system/console/ah(eg **192.168.0.5/system/console/ah**). You can login with these credentials:
 
 	user: admin 
