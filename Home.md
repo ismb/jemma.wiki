@@ -19,6 +19,7 @@ This wiki currently hosts:
 ## Work in progress
 
 - [Milestone 0.9 Refactoring](M0.9-Refactoring)
+- [ZigBee Dongles Notes](ZigBee-Dongles-Notes)
 
 ## Notes about Old/Completed activities
 - [Logging](Logging)
