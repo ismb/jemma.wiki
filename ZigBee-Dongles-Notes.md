@@ -2,18 +2,18 @@
 
 This table, initiated by [Fabio](https://github.com/Tinwor), collects notes about specific HW dongles to be considered for support in JEMMA.
 
-| ZigBee Dongle        | Open Source           | Java API  | Average Price | Tested in Lab by JEMMA developers |Support Implemented in JEMMA| Is module
+| ZigBee Dongle        | Open Source           | Java API  | Average Price | Tested in Lab by JEMMA developers |Support Implemented in JEMMA| Is dongle
 | -------------  |:------------:|    -----:|  -----:| -----:| -----:| -----:|
-|FlexKey | No| Default dongle | ~80$ | ![Yes](https://github.com/Tinwor/JemmaToolchian/blob/master/Immagini/passed.ico)| ![Yes](https://github.com/Tinwor/JemmaToolchian/blob/master/Immagini/passed.ico) | No
-| XBee series 1 802.15.4 (**)    | Only firmware| [implemented](https://code.google.com/p/xbee-api/) | ? | ![Yes](https://github.com/Tinwor/JemmaToolchian/blob/master/Immagini/passed.ico) | No|Yes
-| XBee-Pro series 1 802.15.4  (**)    | Only firmware|   [implemented](https://code.google.com/p/xbee-api/) | ~40$ |![Yes](https://github.com/Tinwor/JemmaToolchian/blob/master/Immagini/passed.ico)  |No|Yes
-|ZB series 2 (**)  | Only firmware      |    [implemented](https://code.google.com/p/xbee-api/) | ~40$|![Yes](https://github.com/Tinwor/JemmaToolchian/blob/master/Immagini/passed.ico) |No|Yes
-|ZigBee Pro series 2 (**) | Only firmware | [implemented](https://code.google.com/p/xbee-api/)| ~42$|![Yes](https://github.com/Tinwor/JemmaToolchian/blob/master/Immagini/passed.ico) |No|Yes
-|EZ430-RF2480|No|[Implemented](http://zb4osgi.aaloa.org/redmine/)|~120$(kit bundle)|No|No|No
-|CC2531 USB|No|[Implemented](http://zb4osgi.aaloa.org/redmine/)| ~50$|No|No|no|  
-|Z-101 ZigBee USB Dongle(*)||| |No |No |No |
+|FlexKey | No| Default dongle | ~80$ | ![Yes](https://github.com/Tinwor/JemmaToolchian/blob/master/Immagini/passed.ico)| ![Yes](https://github.com/Tinwor/JemmaToolchian/blob/master/Immagini/passed.ico) | Yes
+| XBee series 1 802.15.4 (**)    | Only firmware| [implemented](https://code.google.com/p/xbee-api/) | ? | ![Yes](https://github.com/Tinwor/JemmaToolchian/blob/master/Immagini/passed.ico) | No|No
+| XBee-Pro series 1 802.15.4  (**)    | Only firmware|   [implemented](https://code.google.com/p/xbee-api/) | ~40$ |![Yes](https://github.com/Tinwor/JemmaToolchian/blob/master/Immagini/passed.ico)  |No|No
+|ZB series 2 (**)  | Only firmware      |    [implemented](https://code.google.com/p/xbee-api/) | ~40$|![Yes](https://github.com/Tinwor/JemmaToolchian/blob/master/Immagini/passed.ico) |No|No
+|ZigBee Pro series 2 (**) | Only firmware | [implemented](https://code.google.com/p/xbee-api/)| ~42$|![Yes](https://github.com/Tinwor/JemmaToolchian/blob/master/Immagini/passed.ico) |No|No
+|EZ430-RF2480|No|[Implemented](http://zb4osgi.aaloa.org/redmine/)|~120$(kit bundle)|No|No|Yes
+|CC2531 USB|No|[Implemented](http://zb4osgi.aaloa.org/redmine/)| ~50$|No|No|Yes|  
+|Z-101 ZigBee USB Dongle(*)||| |No |No |Yes|
 |ANY2400 DONGLE(*)||||No |No |No |
-|~~EMB-Z2531PA-USB~~|No|Not implemented| ? |No |No |No 
+|~~EMB-Z2531PA-USB~~|No|Not implemented| ? |No |No |Yes
 
 Follow [this](https://code.google.com/p/xbee-api/wiki/XBeeConfiguration) guide to configurate properly XBee modules.
 
