@@ -31,7 +31,7 @@ After all, verify with the commands with -version option.
 
 ###Install FlexGrid device
 
-Plug into Raspberry Pi the FlexGrid device. For some weird reason, the Raspberry will automatically reboot.
+Plug into Raspberry Pi the FlexGrid device. For some weird reason, the Raspberry will automatically reboot(you can solve this issue using an hub usb, connect it in a USB raspberry port and then plug into the hub the flexgrid).
 You are now ready to install Jemma.
 
 ###Get Jemma  
