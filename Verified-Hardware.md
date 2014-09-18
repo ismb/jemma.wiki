@@ -23,4 +23,15 @@
 | Philips HUE lights | [Philips](http://www.philips.com) | LED bulb able to display different tones of white light as well as any color in the spectrum  | [Official website](https://www.meethue.com/en-US) | |
 | Enel smart info | [Enel](http://www.enel.it) | Enel smart info is the first device provided by an electric utility which makes the certified consumption and generation data measured by the electronic smart meter available in consumers' houses. When it is plugged into any electric socket of the house, it can be configured in few minutes to be able to exchange data with the electronic meter through powerline. Electrical consumption and generation (for producers of renewable energy by photovoltaic or mini-eolic plants) can be monitored and analyzed on general purpose or dedicated user interfaces, such as home energy displays, personal computers and smart phones.| |
 | DALI Gateway | [MAC S.R.L.](http://www.mac-italia.com/?lang=en) | A DALI gateway used for lighting system |  |
-
+| (CEDAC) SmarInfo production | [Enel](http://www.enel.it)/[FlexGrid](http://www.flexgrid.it/home_eng.html) | Same as the previous item but used as Smart Info Production | |
+| Centralite Thermostat | [Centralite](http://www.centralite.com/)  | Thermostat device | |
+| RELOC Thermostat | RELOC | Same as before | |
+| YALE Door Lock | (YALE)[http://www.yale.co.uk/en/yale/couk/] | A ZigBee Door Lock device used to remotely manage and control your house’s accesses | | |
+| SmartPlug BitronHome | (URMET)[http://www.urmet.it/urmet_web/en/home.html] | | | |
+| Remote Control BitronHome | (URMET)[http://www.urmet.it/urmet_web/en/home.html] | | | |
+| Temperature & Humidity sensor BitronHome | (URMET)[http://www.urmet.it/urmet_web/en/home.html] | | | |
+| PIR BitronHome | (URMET)[http://www.urmet.it/urmet_web/en/home.html] | | | |
+| Smoke Detector BitronHome | (URMET)[http://www.urmet.it/urmet_web/en/home.html] | | | |
+| Magnetic contact for door/window BitronHome | (URMET)[http://www.urmet.it/urmet_web/en/home.html] | | | |
+| SmartPlug BitronHome | (URMET)[http://www.urmet.it/urmet_web/en/home.html] | | | |
+| Wulian Temperature/Humidity Sensor (WL-TH-01) | [Wulian](http://www.wulian.cc/english/) | | |
