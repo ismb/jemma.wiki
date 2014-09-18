@@ -27,11 +27,11 @@
 | Centralite Thermostat | [Centralite](http://www.centralite.com/)  | Thermostat device | |
 | RELOC Thermostat | RELOC | Same as before | |
 | YALE Door Lock | (YALE)[http://www.yale.co.uk/en/yale/couk/] | A ZigBee Door Lock device used to remotely manage and control your house’s accesses | | |
-| SmartPlug BitronHome | (URMET)[http://www.urmet.it/urmet_web/en/home.html] | | | 
-| Remote Control BitronHome | (URMET)[http://www.urmet.it/urmet_web/en/home.html] | | | 
-| Temperature & Humidity sensor BitronHome | (URMET)[http://www.urmet.it/urmet_web/en/home.html] | | | 
-| PIR BitronHome | (URMET)[http://www.urmet.it/urmet_web/en/home.html] | | | 
-| Smoke Detector BitronHome | (URMET)[http://www.urmet.it/urmet_web/en/home.html] | | | 
+| SmartPlug BitronHome | [URMET](http://www.urmet.it/urmet_web/en/home.html) | | | 
+| Remote Control BitronHome | [URMET](http://www.urmet.it/urmet_web/en/home.html) | | | 
+| Temperature & Humidity sensor BitronHome | [URMET](http://www.urmet.it/urmet_web/en/home.html) | | | 
+| PIR BitronHome | [URMET](http://www.urmet.it/urmet_web/en/home.html) | | | 
+| Smoke Detector BitronHome | [URMET](http://www.urmet.it/urmet_web/en/home.html) | | | 
 | Magnetic contact for door/window BitronHome | (URMET)[http://www.urmet.it/urmet_web/en/home.html] | | | 
-| SmartPlug BitronHome | (URMET)[http://www.urmet.it/urmet_web/en/home.html] | | | 
+| SmartPlug BitronHome | [URMET](http://www.urmet.it/urmet_web/en/home.html) | | | 
 | Wulian Temperature/Humidity Sensor (WL-TH-01) | [Wulian](http://www.wulian.cc/english/) | | |
