@@ -35,3 +35,7 @@
 | Magnetic contact for door/window BitronHome | [URMET](http://www.urmet.it/urmet_web/en/home.html) | | 
 | SmartPlug BitronHome | [URMET](http://www.urmet.it/urmet_web/en/home.html) | | 
 | Wulian Temperature/Humidity Sensor | [Wulian](http://www.wulian.cc/english/) | |
+| Shutter Control J1 | [UBISYS](http://www.ubisys.de/en/smarthome/index.html) | WindowCovering device (turn of/off your shutter) | |
+| Shutter Control J1-R | [UBISYS](http://www.ubisys.de/en/smarthome/index.html) | Same as before but with energy consumption report included | |
+| Level Control D1 | [UBISYS](http://www.ubisys.de/en/smarthome/index.html) | Level Control (e.g. for lighting systems) | |
+| Level Control D1-R | [UBISYS](http://www.ubisys.de/en/smarthome/index.html) | Same as before but with energy consumption report included | |
