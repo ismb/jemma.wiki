@@ -1,7 +1,8 @@
 ## Verified Hardware notes
 
 A comprehensive list of hardware working with JEMMA is available on the main [JEMMA website](http://ismb.github.io/jemma/supportedhw.html).
-Please contact the <a href="mailto:jemma-developers@googlegroups.com" target="_blank">JEMMA Development Team</a> to have new hardware added to this table.
+
+Do you want to have some hardware added to the main list ? Please contact <a href="mailto:jemma-developers@googlegroups.com" target="_blank">JEMMA Development Team</a> to have new hardware added to this table. For hardware to be listed as <img src="http://ismb.github.io/jemma/images/verified.png" alt="verified"> (vedified), please provide a link to some tutorial useful to replicate verification.
 
 Please use the following template:
 
