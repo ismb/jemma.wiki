@@ -103,7 +103,7 @@ ZigBee:ColorLight 1:ah.app.36276195726903800-1:ColorControl
 
 ###Properties
 | Name | Type | Description | Readable(R)/Writable(W)/Eventable(E) |
-| :--: | :--: | :---------- | :----------------------------------: | 
+| :--: | :--- | :---------- | :----------------------------------: | 
 | HS | <ul><li>Hue: java.lang.Short</li><li>Saturation: java.lang.Short</li></ul> | The current HUE and Saturation on the light bulb | R,W,E |
 
 
