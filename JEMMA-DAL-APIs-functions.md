@@ -193,3 +193,23 @@ ZigBee:Fridge:ah.app.22732155569492546-1:Fridge
 | IceParty | java.lang.Boolean | The IceParty mode (on/off) | R,W,E |
 | SuperCoolMode | java.lang.Boolean | The SuperCool mode (on/off) | R,W,E |
 | SuperFreezeMode | java.lang.Boolean | The SuperFreeze mode (on/off) | R,W,E |
+
+##Oven function
+
+The Oven function allows to get and sets many parameters associated with an Oven. Oven functions uses the "Oven" suffix in the UID.
+
+Example of Oven function:
+
+```
+ZigBee:Oven:ah.app.3521399293213672714-1:Oven
+```
+
+###Properties
+| Name | Type | Description | Readable(R)/Writable(W)/Eventable(E) |
+| :--: | :--- | :---------- | :----------------------------------: | 
+| temperature | java.math.BigDecimal | The current temperature for this cycle | R,W,E |
+| cycle | java.math.BigDecimal | The current cycle for this cycle | R,W,E |
+| StartTime | org.energy_home.dal.functions.dataTimeData | The current StartTime for this cycle | R,E |
+| FinishTime | org.energy_home.dal.functions.dataTimeData | The current FinishTime for this cycle | R,E |
+| RemainingTime | org.energy_home.dal.functions.dataTimeData | The current RemainingTime for this cycle | R,E |
+
