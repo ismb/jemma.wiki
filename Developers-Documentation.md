@@ -4,6 +4,7 @@
 - [The JEMMA SW Architecture and ToolChain](SWArch)
 - The Current [list of bundles](Bundles)
 - [Verified Hardware](Verified-Hardware)
+- [JEMMA DAL APIs functions](JEMMA-DAL-APIs-functions)
 
 
 # How-to and Tutorials
