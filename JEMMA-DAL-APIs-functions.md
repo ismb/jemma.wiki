@@ -173,6 +173,23 @@ ZigBee:Washing Machine:ah.app.3521399293213671752-1:WashingMachine
 | execOverloadPauseResume | none | Resumses the cycle previously stopped because of an overload |
 | execOverloadWarning | none | Prints an overload warning on the Washging Machine |
 
+##Fridge function
 
+The Fridge function allows to get and sets many parameters associated with a Fridge. Fridge functions uses the "Fridge" suffix in the UID.
 
+Example of Fridge function UID:
 
+```
+ZigBee:Fridge:ah.app.22732155569492546-1:Fridge
+```
+
+###Properties
+| Name | Type | Description | Readable(R)/Writable(W)/Eventable(E) |
+| :--: | :--- | :---------- | :----------------------------------: | 
+| FridgeTemperature | java.math.BigDecimal | The current Fridge temperature | R,W,E |
+| FreezerTemperature | java.math.BigDecimal | The current Freezer temperature | R,W,E |
+| EcoMode | java.lang.Boolean | The Eco mode (on/off) | R,W,E |
+| HolidayMode | java.lang.Boolean | The Holiday mode (on/off) | R,W,E |
+| IceParty | java.lang.Boolean | The IceParty mode (on/off) | R,W,E |
+| SuperCoolMode | java.lang.Boolean | The SuperCool mode (on/off) | R,W,E |
+| SuperFreezeMode | java.lang.Boolean | The SuperFreeze mode (on/off) | R,W,E |
