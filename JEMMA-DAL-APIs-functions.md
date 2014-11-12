@@ -1,3 +1,5 @@
+This page describes the DAL functions exposed by JEMMA devices. Take a look at [DAL Web APIs](https://github.com/ismb/it.ismb.pert.osgi.dal.web-apis) to find out how to interact with these functions wi HTTP REST and WebSocket clients.
+
 ## OnOff
 The OnOff function provides functionality to turn On and Off a switch and get its status. OnOff functions uses the "OnOff" suffix in the UID. A function like this is created for every device exposing a ZigBee BooleanControl server.
 
