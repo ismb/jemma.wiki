@@ -142,5 +142,37 @@ ZigBee:ColorLight 1:ah.app.36276195726903800-1:MultiLevelControl
 In the example above, the MultiLevelControl is used to control the light intensity of a lamp. It accepts values from 0 to 65535.
 
 
+##WashingMachine function
+
+The WashingMachine function allows to get and sets many parameters associated with a Washing Machine. WashingMachine functions uses the "WashingMachine" suffix in the UID.
+
+Example of WashingMachine function:
+
+```
+ZigBee:Washing Machine:ah.app.3521399293213671752-1:WashingMachine
+```
+
+###Properties
+| Name | Type | Description | Readable(R)/Writable(W)/Eventable(E) |
+| :--: | :--- | :---------- | :----------------------------------: | 
+| temperature | java.math.BigDecimal | The current temperature for this cycle | R,W,E |
+| cycle | java.math.BigDecimal | The current cycle for this cycle | R,W,E |
+| spin | java.math.BigDecimal | The current temperature for this spin | R,W,E |
+| StartTime | org.energy_home.dal.functions.dataTimeData | The current StartTime for this cycle | R,E |
+| FinishTime | org.energy_home.dal.functions.dataTimeData | The current FinishTime for this cycle | R,E |
+| RemainingTime | org.energy_home.dal.functions.dataTimeData | The current RemainingTime for this cycle | R,E |
+
+###Operations
+
+| Name | Arguments | Description |
+| :--: | :--: | :---------- |
+| execStartCycle | none | Starts the cycle now |
+| execStopCycle | none | Stops the cycle now |
+| execPauseCycle | none | Pauses the cycle now |
+| execOverloadPause | none | Pauses the cycle because there is an overload |
+| execOverloadPauseResume | none | Resumses the cycle previously stopped because of an overload |
+| execOverloadWarning | none | Prints an overload warning on the Washging Machine |
+
+
 
 
