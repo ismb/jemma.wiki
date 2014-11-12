@@ -69,5 +69,43 @@ ZigBee:Door Lock 1:ah.app.3781220503199452-1:DoorLock
 | open | none | open the door |
 | close | none | close the door |
 
+##WindowCovering function
+
+The WindowCovering function allows to get the current status of a window covering, to open it or close it.It is created for every  device exposing a ZigBee WindowCovering server. WindowCovering functions uses the "WindowCovering" suffix in the UID.
+
+Example of WindowCovering function UID:
+
+```
+ZigBee:Window Covering 1:ah.app.8987408045443425-1:WindowCovering
+```
+
+###Properties
+| Name | Type | Description | Readable(R)/Writable(W)/Eventable(E) |
+| :--: | :--: | :---------- | :----------------------------------: | 
+| status | java.lang.Short | a value from 0 (opened) to 255 (closed) | R,E |
+
+###Operations
+
+| Name | Arguments | Description |
+| :--: | :--: | :---------- |
+| openUp | none | open window covering |
+| closeDown | none | close the window covering |
+
+##ColorControl function
+
+The ColorLight function allows to get the current HUE and Saturation of a coulored light. It is created for every  device exposing a ZigBee ColorControl server. ColorControl functions uses the "ColorControl" suffix in the UID.
+
+Example of WindowCovering function UID:
+
+```
+ZigBee:ColorLight 1:ah.app.36276195726903800-1:ColorControl
+```
+
+###Properties
+| Name | Type | Description | Readable(R)/Writable(W)/Eventable(E) |
+| :--: | :--: | :---------- | :----------------------------------: | 
+| HS | <ul><li>Hue: java.lang.Short</li><li>Saturation: java.lang.Short</li></ul> | The current HUE and Saturation on the light bulb | R,W,E |
+
+
 
 
