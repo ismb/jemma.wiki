@@ -106,6 +106,24 @@ ZigBee:ColorLight 1:ah.app.36276195726903800-1:ColorControl
 | :--: | :--- | :---------- | :----------------------------------: | 
 | HS | <ul><li>Hue: java.lang.Short</li><li>Saturation: java.lang.Short</li></ul> | The current HUE and Saturation on the light bulb | R,W,E |
 
+The HUE value in degrees must be scaled to values from 0 to 254. 
+The Saturation value is the saturation percentage scaled to values from 0 to 254.
+
+*Example*: If I want to set GREEN as light color, I have to pick up HUE and Saturation values for GREEN.
+
+Green Coulor values:
+
+* HUE: 120°
+* Saturation: 100%
+
+The parameters to the setHS be passed are:
+
+```
+[ {"type":"java.lang.Short","value":"85"},  {"type":"java.lang.Short","value":"254"}]
+```
+
+The HUE have been calculated with the formula: ([HUE in degrees]/360)*254 =~ 85 (for Green)
+The Saturation have been calculated with the formula: ([Saturation %]/200)*254 = 0 (for Green)
 
 
 
