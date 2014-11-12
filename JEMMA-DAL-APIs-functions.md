@@ -1,6 +1,7 @@
 This page describes the DAL functions exposed by JEMMA devices. Take a look at [DAL Web APIs](https://github.com/ismb/it.ismb.pert.osgi.dal.web-apis) to find out how to interact with these functions wi HTTP REST and WebSocket clients.
 
 **Notes about properites**: when a property is readable it means the a method get${PropertyName} can be invoked. When it's writable it means that a method set${PropertyName} can be invoked. When it's Eventable it means that you can use OSGi EventAdmin to subscribe to DAL events (they use "org/osgi/service/dal/FunctionEvent/PROPERTY_CHANGED" topic)
+
 Example: if a property named "data" is readable it means that getData method can be invoked. When it's writable it means that setData method can be invoked.
 
 ## OnOff function
