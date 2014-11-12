@@ -122,8 +122,8 @@ The parameters to the setHS be passed are:
 [ {"type":"java.lang.Short","value":"85"},  {"type":"java.lang.Short","value":"254"}]
 ```
 
-The HUE have been calculated with the formula: ([HUE in degrees]/360)*254 =~ 85 (for Green)
-The Saturation have been calculated with the formula: ([Saturation %]/200)*254 = 0 (for Green)
+* The HUE have been calculated with the formula: ([HUE in degrees]/360)*254 =~ 85 (for Green)
+* The Saturation have been calculated with the formula: ([Saturation %]/200)*254 = 0 (for Green)
 
 
 
