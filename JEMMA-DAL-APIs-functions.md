@@ -123,7 +123,7 @@ The parameters to the setHS be passed are:
 ```
 
 * The HUE have been calculated with the formula: ([HUE in degrees]/360)*254 =~ 85 (for Green)
-* The Saturation have been calculated with the formula: ([Saturation %]/200)*254 = 0 (for Green)
+* The Saturation have been calculated with the formula: ([Saturation %]/100)*254 = 0 (for Green)
 
 ##MultiLevelControl function
 The MultiLevel control function is exposed by every device having a property which can assume a range of values. The MultiLevelControl function uses the suffix "MultiLevelControl" in the UID.
@@ -158,9 +158,9 @@ ZigBee:Washing Machine:ah.app.3521399293213671752-1:WashingMachine
 | temperature | java.math.BigDecimal | The current temperature for this cycle | R,W,E |
 | cycle | java.math.BigDecimal | The current cycle for this cycle | R,W,E |
 | spin | java.math.BigDecimal | The current temperature for this spin | R,W,E |
-| StartTime | org.energy_home.dal.functions.dataTimeData | The current StartTime for this cycle | R,E |
-| FinishTime | org.energy_home.dal.functions.dataTimeData | The current FinishTime for this cycle | R,E |
-| RemainingTime | org.energy_home.dal.functions.dataTimeData | The current RemainingTime for this cycle | R,E |
+| StartTime | org.energy_home.dal.functions.data.TimeData | The current StartTime for this cycle | R,E |
+| FinishTime | org.energy_home.dal.functions.data.TimeData | The current FinishTime for this cycle | R,E |
+| RemainingTime | org.energy_home.dal.functions.data.TimeData | The current RemainingTime for this cycle | R,E |
 
 ###Operations
 
@@ -209,7 +209,7 @@ ZigBee:Oven:ah.app.3521399293213672714-1:Oven
 | :--: | :--- | :---------- | :----------------------------------: | 
 | temperature | java.math.BigDecimal | The current temperature for this cycle | R,W,E |
 | cycle | java.math.BigDecimal | The current cycle for this cycle | R,W,E |
-| StartTime | org.energy_home.dal.functions.dataTimeData | The current StartTime for this cycle | R,E |
-| FinishTime | org.energy_home.dal.functions.dataTimeData | The current FinishTime for this cycle | R,E |
-| RemainingTime | org.energy_home.dal.functions.dataTimeData | The current RemainingTime for this cycle | R,E |
+| StartTime | org.energy_home.dal.functions.data.TimeData | The current StartTime for this cycle | R,E |
+| FinishTime | org.energy_home.dal.functions.data.TimeData | The current FinishTime for this cycle | R,E |
+| RemainingTime | org.energy_home.dal.functions.data.TimeData | The current RemainingTime for this cycle | R,E |
 
