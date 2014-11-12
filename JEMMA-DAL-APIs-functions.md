@@ -125,5 +125,22 @@ The parameters to the setHS be passed are:
 * The HUE have been calculated with the formula: ([HUE in degrees]/360)*254 =~ 85 (for Green)
 * The Saturation have been calculated with the formula: ([Saturation %]/200)*254 = 0 (for Green)
 
+##MultiLevelControl function
+The MultiLevel control function is exposed by every device having a property which can assume a range of values. The MultiLevelControl function uses the suffix "MultiLevelControl" in the UID.
+
+Example of MultiLevelControl function:
+
+```
+ZigBee:ColorLight 1:ah.app.36276195726903800-1:MultiLevelControl
+```
+
+###Properties
+| Name | Type | Description | Readable(R)/Writable(W)/Eventable(E) |
+| :--: | :--- | :---------- | :----------------------------------: | 
+| data | java.math.BigDecimal | The current level | R,W,E |
+
+In the example above, the MultiLevelControl is used to control the light intensity of a lamp. It accepts values from 0 to 65535.
+
+
 
 
