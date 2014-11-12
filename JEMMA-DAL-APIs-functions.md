@@ -3,7 +3,7 @@ This page describes the DAL functions exposed by JEMMA devices. Take a look at [
 **Notes about properites**: when a property is readable it means the a method get${PropertyName} can be invoked. When it's writable it means that a method set${PropertyName} can be invoked. When it's Eventable it means that you can use OSGi EventAdmin to subscribe to DAL events (they use "org/osgi/service/dal/FunctionEvent/PROPERTY_CHANGED" topic)
 Example: if a property named "data" is readable it means that getData method can be invoked. When it's writable it means that setData method can be invoked.
 
-## OnOff
+## OnOff function
 The OnOff function provides functionality to turn On and Off a switch and get its status. OnOff functions uses the "OnOff" suffix in the UID. A function like this is created for every device exposing a ZigBee BooleanControl server.
 
 Example of OnOff function UID:
@@ -26,7 +26,7 @@ ZigBee:SmartPlug 1:ah.app.3521399293210526015-8:OnOff
 | setTrue | none | sets the switch status to true |
 | setFalse | none | sets the switch status to false |
 
-##EnergyMeter
+##EnergyMeter function
 
 The EnergyMeter function allows to get the current consumption value and the total consumption. It is created for every  device exposing a ZigBee SimpleMetering server.
 
