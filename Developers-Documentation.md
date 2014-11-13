@@ -5,6 +5,7 @@
 - The Current [list of bundles](Bundles)
 - [Verified Hardware](Verified-Hardware)
 - [JEMMA DAL APIs functions](JEMMA-DAL-APIs-functions)
+- [JavaGAL rest APIs uris](http://ismb.github.io/jemma/docs/javagal_rest_apis.xls)
 
 
 # How-to and Tutorials
