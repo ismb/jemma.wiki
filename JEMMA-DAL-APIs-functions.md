@@ -83,7 +83,7 @@ ZigBee:Window Covering 1:ah.app.8987408045443425-1:WindowCovering
 ###Properties
 | Name | Type | Description | Readable(R)/Writable(W)/Eventable(E) |
 | :--: | :--: | :---------- | :----------------------------------: | 
-| status | java.lang.Short | a value from 0 (opened) to 255 (closed) | R,E |
+| status | java.lang.Short | a value from 0 (closed) to 255 (opened) | R,E |
 
 ###Operations
 
