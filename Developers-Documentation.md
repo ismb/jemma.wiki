@@ -10,6 +10,7 @@
 
 # How-to and Tutorials
 
+- [How-to: Run a Jemma release with a FlexKey](https://github.com/ismb/jemma/wiki/Running-JEMMA-release-with-a-FlexKey)
 - [How-to: get JEMMA source code and run it on Eclipse PDE](JemmaOnEclipse)
 - [How-to: run Jemma with Flexkey and Flexplug on your own PC](RunOnPc)
 - [How-to: run Jemma with Flexkey and Flexplug on your own Raspberry Pi](RunOnRaspberryPi)
