@@ -8,7 +8,9 @@ First you need to get a JEMMA release:
 
 [Download 0.9_rc2](https://github.com/ismb/jemma/releases/download/0.9-rc2/jemma-bin-0.9-rc2.zip) 
 
-#Configure
+Extract the zip file and enter the jemma binaries folder.
+
+#Runtime Configuration
 Adjust your environment configuration editing *configuration/config.ini* file: Be careful to set the right serial port editing the property editing zgd.dongle.uri property.
 You need to sed the right device serial port device according to your OS ( like "COM1" for Windows or "/dev/ttyUSB0" for linux)
 
