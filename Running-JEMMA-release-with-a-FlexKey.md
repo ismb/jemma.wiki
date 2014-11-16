@@ -12,7 +12,7 @@ Extract the zip file and enter the jemma binaries folder.
 
 #Runtime Configuration
 Adjust your environment configuration editing *configuration/config.ini* file: Be careful to set the right serial port editing the property editing zgd.dongle.uri property.
-You need to sed the right device serial port device according to your OS ( like "COM1" for Windows or "/dev/ttyUSB0" for linux)
+You need to set the right device serial port device according to your OS ( like "COM1" for Windows or "/dev/ttyUSB0" for linux)
 
 
 #Launch
