@@ -163,6 +163,27 @@ ZigBee:Washing Machine:ah.app.3521399293213671752-1:WashingMachine
 | FinishTime | org.energy_home.dal.functions.data.TimeData | The current FinishTime for this cycle | R,E |
 | RemainingTime | org.energy_home.dal.functions.data.TimeData | The current RemainingTime for this cycle | R,E |
 
+The Washing Machine will accept properties values according to the programmed cycle. The table below summarizes possible values:
+
+| Cycle ID | Cycle description | Temperature values | Spin values |
+| :--: | :--- | :---------- | :----------------------------------: | 
+|1|Cotton Standard|40,30,20,0|1600,1200,800,600,400,0|
+|2|Synthetics Resistant|60,40,30,20,0|800,600,400,0|
+|3|Coloureds Intensive|40,30,20,0|1600,1200,800,600,400,0|
+|4|Multi Colour|20,0|1600,1200,800,600,400,0|
+|5|Darks|30,20,0|800,600,400,0|
+|6|Shirts|40,30,20,0|600,400,0|
+|7|Duvets|30,20,0|1200,800,600,400,0|
+|8|Bed & bath|60,40,30,20,0|1600,1200,800,600,400,0|
+|9|Rinse|0|1600,1200,800,600,400,0|
+|10|Spin|0|1600,1200,800,600,400,0|
+|11|Anti Allergy Plus|60,40,30,20,0|1600,1200,800,600,400,0|
+|12|Anti Allergy Delicates|40,30,20,0|1600,1200,800,600,400,0|
+|13|Ultradelicates|30,20,0|0|
+|14|Wool Platinum Care|40,30,20,0|800,600,400,0|
+|15|Mix 30'|30,20,0|800,600,400,0|
+|16|Cotton Standard|90,60,40,30,20,0|1600,1200,800,600,400,0|
+
 ###Operations
 
 | Name | Arguments | Description |
@@ -173,6 +194,7 @@ ZigBee:Washing Machine:ah.app.3521399293213671752-1:WashingMachine
 | execOverloadPause | none | Pauses the cycle because there is an overload |
 | execOverloadPauseResume | none | Resumses the cycle previously stopped because of an overload |
 | execOverloadWarning | none | Prints an overload warning on the Washging Machine |
+
 
 ##Fridge function
 
