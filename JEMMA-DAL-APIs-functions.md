@@ -231,7 +231,7 @@ ZigBee:Oven:ah.app.3521399293213672714-1:Oven
 | Name | Type | Description | Readable(R)/Writable(W)/Eventable(E) |
 | :--: | :--- | :---------- | :----------------------------------: | 
 | temperature | java.math.BigDecimal | The current temperature for this cycle | R,W,E |
-| cycle | java.math.BigDecimal | The current cycle for this cycle | R,W,E |
+| cycle | java.lang.Short | The current cycle for this cycle | R,E |
 | StartTime | org.energy_home.dal.functions.data.TimeData | The current StartTime for this cycle | R,E |
 | FinishTime | org.energy_home.dal.functions.data.TimeData | The current FinishTime for this cycle | R,E |
 | RemainingTime | org.energy_home.dal.functions.data.TimeData | The current RemainingTime for this cycle | R,E |
