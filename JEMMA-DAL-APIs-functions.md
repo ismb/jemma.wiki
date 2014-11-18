@@ -140,7 +140,7 @@ ZigBee:ColorLight 1:ah.app.36276195726903800-1:MultiLevelControl
 | :--: | :--- | :---------- | :----------------------------------: | 
 | data | java.math.BigDecimal | The current level | R,W,E |
 
-In the example above, the MultiLevelControl is used to control the light intensity of a lamp. It accepts values from 0 to 65535.
+In the example above, the MultiLevelControl is used to control the light intensity of a lamp. It accepts values from 0 to 254.
 
 
 ##WashingMachine function
