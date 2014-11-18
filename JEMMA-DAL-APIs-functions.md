@@ -156,9 +156,9 @@ ZigBee:Washing Machine:ah.app.3521399293213671752-1:WashingMachine
 ###Properties
 | Name | Type | Description | Readable(R)/Writable(W)/Eventable(E) |
 | :--: | :--- | :---------- | :----------------------------------: | 
-| temperature | java.math.BigDecimal | The current temperature for this cycle | R,W,E |
-| cycle | java.math.BigDecimal | The current cycle for this cycle | R,W,E |
-| spin | java.math.BigDecimal | The current temperature for this spin | R,W,E |
+| temperature | java.lang.Integer | The current temperature for this cycle | R,E |
+| cycle | java.lang.Short | The current cycle for this cycle | R,W,E |
+| spin | java.math.Short | The current temperature for this spin | R,W,E |
 | StartTime | org.energy_home.dal.functions.data.TimeData | The current StartTime for this cycle | R,E |
 | FinishTime | org.energy_home.dal.functions.data.TimeData | The current FinishTime for this cycle | R,E |
 | RemainingTime | org.energy_home.dal.functions.data.TimeData | The current RemainingTime for this cycle | R,E |
@@ -236,3 +236,37 @@ ZigBee:Oven:ah.app.3521399293213672714-1:Oven
 | FinishTime | org.energy_home.dal.functions.data.TimeData | The current FinishTime for this cycle | R,E |
 | RemainingTime | org.energy_home.dal.functions.data.TimeData | The current RemainingTime for this cycle | R,E |
 
+The Oven will accept properties values according to the programmed cycle. The table below summarizes possible values:
+
+| Cycle ID | Cycle description | Temperature values |
+|1|Multilevel|30,250|
+|2|Grill|30,270|
+|3|Fan Grilling|30,250|
+|4|Roast|30,250|
+|5|Fish|30,250|
+|6|Pizza|30,250|
+|7|Proving|35,40|
+|8|Pastry|30,250|
+|9|Pasteurisation|120,125|
+|10|Slow cook meat|80,85|
+|11|Slow cook fish|70,75|
+|12|Slow cook vegetables|105,110|
+|13|Defrosting|30,35|
+|14|Eco cooking|30,200|
+|15|Bread|pre-defined|
+|16|Beef|pre-defined|
+|17|Veal|pre-defined|
+|18|Lamb|pre-defined|
+|19|Pork|pre-defined|
+|20|Chicken|pre-defined|
+|21|Fish fillet|pre-defined|
+|22|Fish en Papillote|pre-defined|
+|23|Tarts|pre-defined|
+|24|Shortcrust tarts|pre-defined|
+|25|Brioche|pre-defined|
+|26|Cake|pre-defined|
+|27|Desserts|pre-defined|
+|28|Paella|pre-defined|
+|29|Pilau rice|pre-defined|
+|30|Yoghurt|pre-defined|
+|31|Pizza with stone|pre-defined|
