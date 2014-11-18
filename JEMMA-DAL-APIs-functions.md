@@ -239,6 +239,7 @@ ZigBee:Oven:ah.app.3521399293213672714-1:Oven
 The Oven will accept properties values according to the programmed cycle. The table below summarizes possible values:
 
 | Cycle ID | Cycle description | Temperature values |
+| :--: | :--- | :---------- |
 |1|Multilevel|30,250|
 |2|Grill|30,270|
 |3|Fan Grilling|30,250|
