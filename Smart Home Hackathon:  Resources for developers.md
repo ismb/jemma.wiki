@@ -2,7 +2,7 @@ This page contains a list fo resources and tutorials for developers participatin
 
 ##Documentation
 
-During the Hackathon you will have the change to interact with JEMMA platform with HTTP REST and WebSocket APIs.
+The easiest way you can interact with the Energy@Home eco-system is through HTTP REST and WebSocket APIs exposed by the JEMMA platform:
 - [DAL HTTP REST and WebSocket APIs documentation](https://github.com/ismb/it.ismb.pert.osgi.dal.web-apis/blob/master/README.md)
 - [Documentation of DAL Functions exposed by JEMMA devices](https://github.com/ismb/jemma/wiki/JEMMA-DAL-APIs-functions)
 
