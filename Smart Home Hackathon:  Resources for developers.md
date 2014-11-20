@@ -12,7 +12,7 @@ Both pages includes examples on how to interact with JEMMA appliances through th
 
 - The [test environment](https://github.com/ismb/it.ismb.pert.osgi.dal.web-apis/releases/download/1.1/dal-web-apis-bin.zip): provides an implementation of a simulated home environment that can be used to test your software components with fake devices.
 - [JEMMA v0.9 binaries](https://github.com/ismb/jemma/releases/download/0.9/jemma-bin-0.9.zip): can be downloaded and runned in a PC with a FlexKey and other ZigBee devices. You'll be able to use the APIs against a real set-up
-- [Fork github repository](https://github.com/ismb/jemma/fork) if you want to contribute to JEMMA code
+- [Fork github repository](https://github.com/ismb/jemma/fork) if you want to direcly access to JEMMA code
 
 #Booking the access to the real demo
 
