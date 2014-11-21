@@ -286,3 +286,21 @@ The Oven will accept properties values according to the programmed cycle. The ta
 | execOverloadWarning | none | Prints an overload warning on the Washging Machine |
 
 You can execute Start/Stop operations only against cycle with pre-defined value for safety/normative reasons
+
+##PowerProfile function
+The PowerProfile function allows to get parameters associated with the scheduled energy consumption of appliances. PowerProfile functions uses the "PowerProfile" suffix in the UID.
+
+| Name | Type | Description | Readable(R)/Writable(W)/Eventable(E) |
+| :--: | :--- | :---------- | :----------------------------------: | 
+| TotalProfileNum | java.math.Short | Total number of power profile available | R |
+| PowerProfilePhases | org.energy_home.dal.functions.data.PowerProfilePhasesData | The energy phases | R |
+
+*NOTE*: to see power profile, first you need to invoke getTotalProfileNum, the getPowerProfilePhases specifying as an argument a Short value referring to the power profile you want to get info about.
+
+For instance if getTotalProfileNum returns "1", it means that there is only 1 PowerProfile and you have to specify the Short argument "0" when you invoke getPowerProfilePhases (like array indexing).
+
+An example response of getPowerProfilePhases request is
+
+```
+{"powerProfileID":1,"totalProfileNum":1,"phases":[{"Energy":0,"EnergyPhaseID":1,"ExpectedDuration":0,"MacroPhaseID":0,"MaxActivationDelay":65535},{"Energy":257,"EnergyPhaseID":0,"ExpectedDuration":19984,"MacroPhaseID":0,"MaxActivationDelay":25},{"Energy":0,"EnergyPhaseID":0,"ExpectedDuration":0,"MacroPhaseID":0,"MaxActivationDelay":0}]
+```
