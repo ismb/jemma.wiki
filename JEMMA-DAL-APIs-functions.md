@@ -159,6 +159,7 @@ ZigBee:Washing Machine:ah.app.3521399293213671752-1:WashingMachine
 | temperature | java.lang.Integer | The current temperature for this cycle | R,E |
 | cycle | java.lang.Short | The current cycle for this cycle | R,W,E |
 | spin | java.math.Short | The current temperature for this spin | R,W,E |
+| RemoteControl | java.lang.Boolean | True if the appliance is remotely controllable | R |
 | StartTime | org.energy_home.dal.functions.data.TimeData | The current StartTime for this cycle | R,E |
 | FinishTime | org.energy_home.dal.functions.data.TimeData | The current FinishTime for this cycle | R,E |
 | RemainingTime | org.energy_home.dal.functions.data.TimeData | The current RemainingTime for this cycle | R,E |
@@ -232,6 +233,7 @@ ZigBee:Oven:ah.app.3521399293213672714-1:Oven
 | :--: | :--- | :---------- | :----------------------------------: | 
 | temperature | java.math.BigDecimal | The current temperature for this cycle | R,E |
 | cycle | java.lang.Short | The current cycle for this cycle | R,E |
+| RemoteControl | java.lang.Boolean | True if the appliance is remotely controllable | R |
 | StartTime | org.energy_home.dal.functions.data.TimeData | The current StartTime for this cycle | R,E |
 | FinishTime | org.energy_home.dal.functions.data.TimeData | The current FinishTime for this cycle | R,E |
 | RemainingTime | org.energy_home.dal.functions.data.TimeData | The current RemainingTime for this cycle | R,E |
@@ -271,3 +273,16 @@ The Oven will accept properties values according to the programmed cycle. The ta
 |29|Pilau rice|pre-defined|
 |30|Yoghurt|pre-defined|
 |31|Pizza with stone|pre-defined|
+
+
+###Operations
+
+| Name | Arguments | Description |
+| :--: | :--: | :---------- |
+| execStartCycle | none | Starts the cycle now |
+| execStopCycle | none | Stops the cycle now |
+| execOverloadPause | none | Pauses the cycle because there is an overload |
+| execOverloadPauseResume | none | Resumses the cycle previously stopped because of an overload |
+| execOverloadWarning | none | Prints an overload warning on the Washging Machine |
+
+You can execute Start/Stop operations only against cycle with pre-defined value for safety/normative reasons
