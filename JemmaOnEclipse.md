@@ -72,11 +72,12 @@ The **dependencies** directory contains all bundles required by the target platf
 8. A list of available plugins will appear, click "_Finish_" to confirm, the "_Edit target definition_" window should look like the one show in the image below.
 [[img/eclipse_tp.png]]
 
-10.   Click "_Finish_"  and set the just-created target platform as Active (tick the checkbox as shown in the figure below) and press ok. *Note*: Eclipse will report a bunch of errors before setting the target platform: those errors will be solved once the target platform is properly set
+10.   Click "_Finish_"  and set the just-created target platform as Active (tick the checkbox as shown in the figure below) and press ok.
 
 [[img/eclipse_tp_check.png]]
 -->
 
+ *Note*: Eclipse will report a bunch of errors before setting the target platform: those errors will be solved once the target platform is properly set
 From Eclipse, open *jemma.target* file in *jemma.Distribution* project and from the Target Definition editor select "Set as Target Platform" in the top-right corner of the editor as shown in the figure below:
 
 [[img/eclipse_tp_editor.png]]
