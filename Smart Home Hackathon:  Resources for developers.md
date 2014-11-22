@@ -23,3 +23,7 @@ You can test your application against the real demo by booking a 30 minutes slot
 ##Contacts
 
 Follow instructions in [this page](http://ismb.github.io/jemma/devteam.html) to subscribe to the jemma-general Mailing List. If needed, the Mailing List will be used by tutors to share tips and additional information during the event.
+
+## Slides
+
+A ZIP file with all Slides from day 1 presentations are available [here](http://goo.gl/hRlSxw)
