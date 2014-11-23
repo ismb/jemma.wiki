@@ -210,8 +210,8 @@ ZigBee:Fridge:ah.app.22732155569492546-1:Fridge
 ###Properties
 | Name | Type | Description | Readable(R)/Writable(W)/Eventable(E) |
 | :--: | :--- | :---------- | :----------------------------------: | 
-| FridgeTemperature | java.math.BigDecimal | The current Fridge temperature | R,W,E |
-| FreezerTemperature | java.math.BigDecimal | The current Freezer temperature | R,W,E |
+| FridgeTemperature | java.math.BigDecimal | The current Fridge temperature | R,E |
+| FreezerTemperature | java.math.BigDecimal | The current Freezer temperature | R,E |
 | EcoMode | java.lang.Boolean | The Eco mode (on/off) | R,W,E |
 | HolidayMode | java.lang.Boolean | The Holiday mode (on/off) | R,W,E |
 | IceParty | java.lang.Boolean | The IceParty mode (on/off) | R,W,E |
