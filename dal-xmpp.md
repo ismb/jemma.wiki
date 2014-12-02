@@ -43,9 +43,9 @@ List of all available devices
    </iq>
    
    
-   return deviceSRefs = context.getServiceReferences(
-			Device.class.getName(),
-			'(' + Device.SERVICE_STATUS + '=' + Device.STATUS_ONLINE + ')');
+   `return deviceSRefs = context.getServiceReferences(`
+			`Device.class.getName(),`
+			`'(' + Device.SERVICE_STATUS + '=' + Device.STATUS_ONLINE + ')');`
    
    
    <iq type='result'
