@@ -1,3 +1,5 @@
+***Warning***: the following page is deprecated, visit [this page](Running-JEMMA-release-with-a-FlexKey) for an updated version
+
 Howto: run Jemma with Flexkey and Flexplug on your own PC
 ============================================================
 
