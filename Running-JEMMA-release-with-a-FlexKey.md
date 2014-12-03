@@ -6,8 +6,8 @@ If you don't have a java version installed, you can use Oracle JVM: https://www.
 
 First you need to get a JEMMA release:
 
-Reccomended:[Download 0.9](https://github.com/ismb/jemma/releases/download/0.9/jemma-bin-0.9.zip)
-Old version:[Download 0.9_rc2](https://github.com/ismb/jemma/releases/download/0.9-rc2/jemma-bin-0.9-rc2.zip) 
+- Reccomended:[Download 0.9](https://github.com/ismb/jemma/releases/download/0.9/jemma-bin-0.9.zip)
+- Old version:[Download 0.9_rc2](https://github.com/ismb/jemma/releases/download/0.9-rc2/jemma-bin-0.9-rc2.zip) 
 
 Extract the zip file and enter the jemma binaries folder.
 
