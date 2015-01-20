@@ -30,7 +30,7 @@ This command will create a folder named *jemma* containing the software.
 
 To generate eclipse project, run this command from the *jemma* folder:
 
-	mvn clean package eclipse:eclipse -D eclipse.pde install
+	mvn clean package eclipse:eclipse -Declipse.pde install
 
 This will also compile and install in your local maven repository JEMMA's bundles
 
