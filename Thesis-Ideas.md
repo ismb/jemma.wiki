@@ -4,26 +4,7 @@ If you are **a BSc or MSc student** and you are interested in any of the ideas b
 
 If you belong to **a research group** interested in technologies and services for energy efficiency in the home based upon device to device communication and you are willing to tutor students implementing these ideas or proposing new ones [contact us](mailto:jemma-developers@googlegroups.com)!.
 
-Index:
-
-- [**JEMMA-01** - System Testing for heterogeneous Home Automation solutions: a real-world case](#JEMMA-01)
-- [**JEMMA-02** - Integration of new commercial devices into JEMMA](#JEMMA-02)
-- [**JEMMA-03** - Device Communication Technology Abstraction Layer](#JEMMA-03)
-- [**JEMMA-04** - Device Data Model Layer](#JEMMA-04)
-- [**JEMMA-05** - Integration of JEMMA with IFTTT](#JEMMA-05)
-- [**JEMMA-06** - Developing a mobile application for Jemma](#JEMMA-06)
-- [**JEMMA-XX** - Template for new proposals](#JEMMA-XX)
-
-## Proposals details
-
-| Thesis title | <a name="JEMMA-01">System Testing for heterogeneous Home Automation solutions: a real-world case</a> |
-|:-------------:|:-------------|
-| **Reference** | **JEMMA-01** |
-| **Description** | JEMMA is deployed in homes and must inter-operate reliably with a large number of heterogeneous devices implementing parts of the ZigBee standard. While reliability is a must, performing automated or semi-automated tests in this kind of systems is not trivial. The objective of this thesis are:<ul><li>to analyze state-of-the-art practices and solutions for performing system-testing in OSGi-based home automation solutions involving real devices in the testing loop.</li><li>To propose, implement and validate a system testing framework suitable for a real reference home area network using JEMMA</li></ul>  |
-| **Keywords** | Unit/Integration Testing, System Testing, ZigBee HA |
-| **Prerequisites** | Suitable for students in: Computer Science, Computer Engineering or similar. Good knowledge and some experience with Java, [Software Testing](http://en.wikipedia.org/wiki/Software_testing) concepts and technologies. Knowledge of OSGi, ZigBee is a plus. |
-| **Proposed by** | [ISMB](http://www.ismb.it) |
-| **Contact** | [JEMMA Development team](mailto:jemma-developers@googlegroups.com?subject=Inquiry about JEMMA-01) |
+## Active Thesis Proposal
 
 ***
 
@@ -35,17 +16,6 @@ Index:
 | **Prerequisites** | Suitable for students in: Computer Science, Computer Engineering or similar. Good knowledge and some experience with Java. Knowledge of OSGi, ZigBee is a plus. |
 | **Proposed by** | [*Telecom Italia*](http://www.telecomitalia.it/) |
 | **Contact** | [JEMMA Development team](mailto:jemma-developers@googlegroups.com?subject=Inquiry about JEMMA-02) |
-
-***
-
-| Thesis title | <a name="JEMMA-03">Device Communication Technology Abstraction Layer</a> |
-|:-------------:|:-------------|
-| **Reference** | **JEMMA-03** |
-| **Description** | The goal of this thesis is to design and implement a software layer that abstracts the JEMMA application from the device communication technology (e.g. WiFi vs ZigBee vs Bluetooth). |
-| **Keywords** | ZigBee Home Automation |
-| **Prerequisites** | Suitable for students in: Computer Science, Computer Engineering or similar. Good knowledge and some experience with Java and OSGi. Knowledge of ZigBee is a plus. |
-| **Proposed by** | [*Telecom Italia*](http://www.telecomitalia.it/) |
-| **Contact** | [JEMMA Development team](mailto:jemma-developers@googlegroups.com?subject=Inquiry about JEMMA-03) |
 
 ***
 
@@ -115,3 +85,28 @@ Index:
 | **Contact** | [JEMMA Development team](mailto:jemma-developers@googlegroups.com?subject=Inquiry about JEMMA-XX) |
 
 ***
+
+## Past Thesis Proposals
+
+| Thesis title | <a name="JEMMA-01">System Testing for heterogeneous Home Automation solutions: a real-world case</a> |
+|:-------------:|:-------------|
+| **Reference** | **JEMMA-01** |
+| **Description** | JEMMA is deployed in homes and must inter-operate reliably with a large number of heterogeneous devices implementing parts of the ZigBee standard. While reliability is a must, performing automated or semi-automated tests in this kind of systems is not trivial. The objective of this thesis are:<ul><li>to analyze state-of-the-art practices and solutions for performing system-testing in OSGi-based home automation solutions involving real devices in the testing loop.</li><li>To propose, implement and validate a system testing framework suitable for a real reference home area network using JEMMA</li></ul>  |
+| **Keywords** | Unit/Integration Testing, System Testing, ZigBee HA |
+| **Prerequisites** | Suitable for students in: Computer Science, Computer Engineering or similar. Good knowledge and some experience with Java, [Software Testing](http://en.wikipedia.org/wiki/Software_testing) concepts and technologies. Knowledge of OSGi, ZigBee is a plus. |
+| **Proposed by** | [ISMB](http://www.ismb.it) |
+| **Contact** | [JEMMA Development team](mailto:jemma-developers@googlegroups.com?subject=Inquiry about JEMMA-01) |
+| **Status** | *on-going as Energy@home activity* |
+
+
+***
+
+| Thesis title | <a name="JEMMA-03">Device Communication Technology Abstraction Layer</a> |
+|:-------------:|:-------------|
+| **Reference** | **JEMMA-03** |
+| **Description** | The goal of this thesis is to design and implement a software layer that abstracts the JEMMA application from the device communication technology (e.g. WiFi vs ZigBee vs Bluetooth). |
+| **Keywords** | ZigBee Home Automation |
+| **Prerequisites** | Suitable for students in: Computer Science, Computer Engineering or similar. Good knowledge and some experience with Java and OSGi. Knowledge of ZigBee is a plus. |
+| **Proposed by** | [*Telecom Italia*](http://www.telecomitalia.it/) |
+| **Contact** | [JEMMA Development team](mailto:jemma-developers@googlegroups.com?subject=Inquiry about JEMMA-03) |
+| **Status** | *Completed* |
