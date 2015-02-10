@@ -4,6 +4,21 @@ If you are **a BSc or MSc student** and you are interested in any of the ideas b
 
 If you belong to **a research group** interested in technologies and services for energy efficiency in the home based upon device to device communication and you are willing to tutor students implementing these ideas or proposing new ones [contact us](mailto:jemma-developers@googlegroups.com)!.
 
+## General ideas
+
+This lists provides ideas for improvements that have been identified in past developer discussions [Contact us](mailto:jemma-developers@googlegroups.com) if you are interested in working on these aspects. 
+
+- Automated tests (unit & integration tests)
+- Refactoring for better adoption of OSGi patterns/practices
+- Alternate JEMMA bindings or implementations (e.g. android/Python/NodeJS, etc.)
+- Interoperability with other tools/data-models/middleware etc.
+- Control aspects
+- Integration of new Hardware or standards
+- support for of private or public cloud back-ends to store consumption data, etc. (e.g. xively, Amazon/Google/Microsoft storage services, etc.)
+- Apps
+- Documentation
+
+
 ## Active Thesis Proposal
 
 ***
@@ -86,18 +101,7 @@ If you belong to **a research group** interested in technologies and services fo
 
 ***
 
-## Other areas of improvement
 
-This lists provides ideas for imporovement which need to be detailed mode. [Contact us](mailto:jemma-developers@googlegroups.com) if you are interested in working on these aspects. 
-
-- Automated tests (unit & integration tests)
-- Refactoring for better adoption of OSGi patterns/practices
-- Alternate JEMMA bindings or implementations (e.g. android/Python/NodeJS, etc.)
-- Documentation
-- Interoperability with other tools/data-models/middleware etc.
-- Control aspects
-- Integration of new Hardware or standards
-- support for of private or public cloud back-ends (i.e. to store consumption data, etc.)
 
 ## Past Thesis Proposals
 
