@@ -97,6 +97,7 @@ This lists provides ideas for imporovement which need to be detailed mode. [Cont
 - Interoperability with other tools/data-models/middleware etc.
 - Control aspects
 - Integration of new Hardware or standards
+- support for of private or public cloud back-ends (i.e. to store consumption data, etc.)
 
 ## Past Thesis Proposals
 
