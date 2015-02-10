@@ -96,6 +96,7 @@ This lists provides ideas for imporovement which need to be detailed mode. [Cont
 - Documentation
 - Interoperability with other tools/data-models/middleware etc.
 - Control aspects
+- Integration of new Hardware or standards
 
 ## Past Thesis Proposals
 
