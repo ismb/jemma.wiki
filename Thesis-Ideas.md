@@ -86,6 +86,17 @@ If you belong to **a research group** interested in technologies and services fo
 
 ***
 
+## Other areas of improvement
+
+This lists provides ideas for imporovement which need to be detailed mode. [Contact us](mailto:jemma-developers@googlegroups.com) if you are interested in working on these aspects. 
+
+- Automated tests (unit & integration tests)
+- Refactoring for better adoption of OSGi patterns/practices
+- Alternate JEMMA bindings or implementations (e.g. android/Python/NodeJS, etc.)
+- Documentation
+- Interoperability with other tools/data-models/middleware etc.
+- Control aspects
+
 ## Past Thesis Proposals
 
 | Thesis title | <a name="JEMMA-01">System Testing for heterogeneous Home Automation solutions: a real-world case</a> |
