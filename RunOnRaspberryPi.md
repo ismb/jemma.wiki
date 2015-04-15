@@ -36,7 +36,7 @@ You are now ready to install Jemma.
 
 ###Get Jemma  
 
-Download Jemma Binary distribution for Raspberry Pi from [here](https://github.com/ismb/jemma/releases/download/v0.0.1/jemma-0.0.1.zip), unpack it and upload it on the Raspberry via ssh/scp e.g. into  /opt/jemma
+Download Jemma Binary distribution for Raspberry Pi from [here](https://github.com/ismb/jemma/releases/download/0.9/jemma-bin-0.9.zip), unpack it and upload it on the Raspberry via ssh/scp e.g. into  /opt/jemma
 
 ##Running Jemma  
 
