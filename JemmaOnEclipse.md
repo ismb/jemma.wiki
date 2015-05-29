@@ -36,14 +36,26 @@ This command will create a series of folder named as each project.
 
 ## Generating Eclipse projects
 
-To generate eclipse projects from most of the jemma components, you need to run Maven from the *jemma* folder as follows:
+To generate eclipse projects from most of the jemma components, you need to run Maven as follows:
 
-	cd jemma
 	mvn clean package eclipse:eclipse -Declipse.pde install
 
-This will also compile and install in your local maven repository JEMMA's bundles
 
-*Note*: at the moment this is not needed for other projects because they are handled as plain PDE projects - but they shall be mavenized in the future as well.
+This needs to be done in all the mavenized projects, namely:
+
+- ismb/jemma
+- ismb/jemma.osgi.javagal
+
+This will also compile and install in your local maven repository JEMMA's bundles.
+
+*Note*: at the moment this is not needed for other projects because they are handled as plain PDE projects - but they shall be mavenized in the future as well. Non-mavenized projects are:
+
+- ismb/it.ismb.pert.osgi.dal
+- ismb/it.ismb.pert.osgi.dal.functions
+- ismb/it.ismb.pert.osgi.dal.functions.eh
+- ismb/jemma.osgi.dal
+- ismb/it.ismb.pert.osgi.dal.web-apis
+- ismb/jemma.osgi.javagal
 
 
 ##Import Jemma projects
