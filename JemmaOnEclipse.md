@@ -55,8 +55,6 @@ This will also compile and install in your local maven repository JEMMA's bundle
 - ismb/it.ismb.pert.osgi.dal.functions.eh
 - ismb/jemma.osgi.dal
 - ismb/it.ismb.pert.osgi.dal.web-apis
-- ismb/jemma.osgi.javagal
-
 
 ##Import Jemma projects
 
@@ -119,6 +117,9 @@ From Eclipse, open *jemma.target* file in *jemma.Distribution* project and from 
 
 **Important note**: Every time you re-generate eclipse projects using maven, make sure the target platform is properly reloaded by eclipse PDE, sometimes an eclipse restart is required.
 
+##Caveats for Linux users
+
+Under Linux, you must remember that you must have proper permissions to access the /dev/ttyUSB0 device (the ZigBee dongle). You can check the required permissions with ```ls -alh /dev/ttyUSB0``` and make sure that your user has full access. In Ubuntu and derivatives you can just add your user to the "dialout" group.
 
 ##Running GAL
 If you are using the legacy GAL downloaded in the first step of this guide, connect the FlexKey to your pc, wait for your OS to detect and instantiate a proper driver for it.
