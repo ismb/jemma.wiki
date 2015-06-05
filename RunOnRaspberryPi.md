@@ -55,3 +55,5 @@ Now open your browser and visit the localhost of Raspberry Pi at this directory 
 **NOTE:** you can edit both port and credentials of felix web console by editing the file *configuration/config.ini* in the JEMMA distribution
 
 On this felix webconsole tab will let you interact with ZigBee plugs and appliances. This GUI will also let you interact with the ZigBee network to install appliances and associate plugs.
+
+After installation of device in Web Console AH, configure device with the proper details and hit update.
