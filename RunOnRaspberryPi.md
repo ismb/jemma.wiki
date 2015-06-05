@@ -17,10 +17,10 @@ Log-in Raspberry Pi, run the command for extracting jdk-8u6-linux-arm-vfp-hflt.t
 
 Set default java and javac to the new installed jdk8.
 
-	 sudo update-alternatives –install /usr/bin/javac javac /opt/jdk1.8.0_06/bin/javac 1
-	 sudo update-alternatives –install /usr/bin/java java /opt/jdk1.8.0_06/bin/java 1  
-	 sudo update-alternatives –config javac
-	 sudo update-alternatives –config java   
+	 sudo update-alternatives –-install /usr/bin/javac javac /opt/jdk1.8.0_06/bin/javac 1
+	 sudo update-alternatives –-install /usr/bin/java java /opt/jdk1.8.0_06/bin/java 1  
+	 sudo update-alternatives –-config javac
+	 sudo update-alternatives –-config java   
 
 After all, verify with the commands with -version option.   
 
