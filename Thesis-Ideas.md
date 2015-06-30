@@ -71,7 +71,7 @@ This lists provides ideas for improvements that have been identified in past dev
 |:-------------:|:-------------|
 | **Reference** | **JEMMA-07** |
 | **Description** | The goal of this thesis is to integrate the main components of the JEMMA DAL (Device Abstraction Layer), namely the JavaGAL and Cluster Libraries, into [OpenHAB](http://www.openhab.org/), a well-known general-purpose, standard-agnostic middleware for home automation applications. The main expected outcome is to demonstrate an "open" rule-oriented application and GUI levaraging support of Energy@home-compliant devices as well as other COTS devices implementing various home automation protocols and standards (e.g. KNX, enOcean, Modbus, etc.) as well as providing design guidelines for analysing further convergence possibilities between JEMMA and [OpenHAB](http://www.openhab.org/).
-| **Keywords** | ZigBee HA, Mobile Application |
+| **Keywords** | Open Standards, OpenHAB, ZigBee HA|
 | **Prerequisites** | Suitable for students in: Computer Science, Computer Engineering or similar. Experience in Java. OSGi knowledge is a plus. |
 | **Proposed by** | [*ENEL Distribuzione*](https://www.enel.it/it-IT/reti/enel_distribuzione/), [*Telecom Italia*](http://www.telecomitalia.it/), [ISMB](http://www.ismb.it)|
 | **Contact** | [JEMMA Development team](mailto:jemma-developers@googlegroups.com?subject=Inquiry about JEMMA-07) |
@@ -87,6 +87,18 @@ This lists provides ideas for improvements that have been identified in past dev
 | **Proposed by** | [ISMB](http://www.ismb.it)|
 | **Contact** | [JEMMA Development team](mailto:jemma-developers@googlegroups.com?subject=Inquiry about JEMMA-08) |
 
+***
+
+| Thesis title | <a name="JEMMA-09">Easing interoperability in the Smart Home Domain</a> |
+|:-------------:|:-------------|
+| **Reference** | **JEMMA-09** |
+| **Description** | Emerging business models will soon start rewarding home users willing to share the energy flexibility offered by their smart appliances with the Smart Grid. The large number of heterogeneous (both open and closed) standards and solutions characterizing the “Smart Home” domain is however hindering such possibility. Sustainable approaches to ease interoperability among such tools and correct mapping towards data models employed in the Smart Grid domain must thus be enforced, possibly requiring minimal user intervention. The goal of this thesis is to analyze and propose solutions for easing interoperability and convergence among JEMMA (the Energy@home reference implementation) and other open-source eco-systems. The proposed solution will be validated by realizing a prototype proof-of-concept and tutorials to be released as open-source within the JEMMA project.|
+| **Keywords** | Interoperability, OSGi, OpenHAB, Data models|
+| **Prerequisites** | The thesis is suitable for students in Computer Science / Computer Engineering / Network Engineering or equivalent courses; aailability to work in strict contact with Energy@home tutors at ISMB premises;
+Good programming skills in Java; at least basic experience in designing/developing distributed systems using open-source solutions (e.g. web oriented applications); knowledge about OSGi ZigBee HA, CIM and, more in general, open source tools, standards and interoperability issues in Smart Home and Smart Grid scenarios is a bonus
+ |
+| **Proposed by** | [Energy@home](http://www.energy-home.it)|
+| **Contact** | [JEMMA Development team](mailto:jemma-developers@googlegroups.com?subject=Inquiry about JEMMA-09) |
 
 ***
 
