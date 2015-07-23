@@ -3,6 +3,11 @@ How-to: get the source and run it on Eclipse PDE
 
 This guide will help you setting up Eclipse Plugin Development Environment to contribute to JEMMA code or debug it.
 
+**IMPORTANT NOTE**: these instructions are valid for Jemma versions equals or inferior to 0.9.3.
+After clonding the main jemma project, you should thus do: ```git checkout 0.9.3 -b 0.9.3``` inside the "jemma" folder. 
+
+As of July 2015 we are working on a new checkout mechanism to use stable binary bundles for normal development and only checkout from repositories the source of bundles when they need to be modified.
+
 ##Requirements
 
 To contribute to the JEMMA project it is essential for you to have:
