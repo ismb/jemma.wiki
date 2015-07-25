@@ -135,3 +135,12 @@ If you want to use the embedded JavaGAL just connect the FlexKey to the pc.
 Open eclipse menu "Run->Run Configurations". A Launch configuration called _zgd_ is avaliable as OSGI Framework configuration for those running the legacy gal, as shown in the figure below. If you want tu use JavaGAL you can select *javagal Linux* or *javagal Windows* launch configurations.
 
 [[img/eclipse_launch.png]]
+
+
+## Misc notes
+
+For the woodstox problem:
+
+````
+mvn install:install-file -Dfile=/home/tomasi/tmp/wstx-asl-3.2.3.jar -DgroupId=woodstox -DartifactId=wstx-asl -Dversion=3.2.3 -Dpackaging=jar
+````
