@@ -1,3 +1,6 @@
+Smart Home Hackathon: Resources for developers
+==============================================
+
 This page contains a list fo resources and tutorials for developers participating to the [Smart Home Hackathon](http://gnammo.com/events/1657/smart-home-hackathon)
 
 ##Documentation
