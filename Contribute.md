@@ -8,7 +8,7 @@ The fork&pull process works as follows:
 - Checkout your cloned repository. If you cloned JavaGAL the command can be by doing `git clone git@github.com:your-user-name/jemma.osgi.javagal.git`
 - On your cloned repository, create a branch with a sensible name (e.g. *new-automation-feature-1*).
     - In case you are working to solve one of the [known issues](https://github.com/ismb/jemma.osgi.javagal/issues), please include the issue number in the branch name (e.g. *implementing-issue-41*).
-- Refere to [this page] if you use Eclipse PDE and want to run jemma there.
+- Refere to [this page](JemmaOnEclipse) if you use Eclipse PDE and want to run jemma there.
 - When your proposed modifications are complete, you can generate a pull request, e.g. asking to merge `implementing-issue-41` into `jemma.osgi.javagal/master`. 
 - Your pull request will be reviewed by the [JEMMA Developlment Team](http://ismb.github.io/jemma/credits.html), which will accept it into the main repository or ask for revisions.
 
