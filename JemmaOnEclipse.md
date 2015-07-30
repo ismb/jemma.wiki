@@ -1,5 +1,5 @@
-How-to: get JEMMA bundles and run it on Eclipse PDE
-===================================================
+How-to: get JEMMA bundles and run them on Eclipse PDE
+=====================================================
 
 This guide will help you setting up Eclipse Plugin Development Environment to contribute to JEMMA code or debug it.
 
@@ -57,3 +57,8 @@ Open eclipse menu "Run->Run Configurations". Two launch configuration files are 
 Before launching the launch configuration, make sure that *-Dzgd.dongle.uri* property has a valid value, according to the port assigned by the operating system to your FlexKey as shown in the figure below
 
 [[img/eclipse_launch_args.png]]
+
+##Next steps
+
+* (Contribute to an existing jemma bundle)[ContributeToABundle]
+* (Create your own bundle exploting jemma environment)[CreateYourBundle]
