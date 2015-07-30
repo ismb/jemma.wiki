@@ -1,4 +1,4 @@
-#Contribute
+#Contribute to existing jemma bundles
 
 JEMMA follows the [fork&pull process](https://help.github.com/articles/using-pull-requests) for collecting and quality-checking contributions from the development community.
 
