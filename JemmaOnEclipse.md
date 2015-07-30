@@ -54,3 +54,6 @@ Open eclipse menu "Run->Run Configurations". Two launch configuration files are 
 
 [[img/eclipse_launch.png]]
 
+Before launching the launch configuration, make sure that *-Dzgd.dongle.uri* property has a valid value, according to the port assigned by the operating system to your FlexKey as shown in the figure below
+
+[[img/eclipse_launch_args.png]]
