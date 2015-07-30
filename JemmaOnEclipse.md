@@ -60,5 +60,5 @@ Before launching the launch configuration, make sure that *-Dzgd.dongle.uri* pro
 
 ##Next steps
 
-* (Contribute to an existing jemma bundle)[ContributeToABundle]
-* (Create your own bundle exploting jemma environment)[CreateYourBundle]
+* [Contribute to an existing jemma bundle](ContributeToABundle)
+* [Create your own bundle exploting jemma environment](CreateYourBundle)
