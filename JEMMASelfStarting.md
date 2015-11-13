@@ -44,9 +44,9 @@ Nightly reboots can be life-savers, in case the gateway gets stuck for some reas
 This can be achieved e.g. by creating a file such as ```/etc/cron.d/zz-reboot``` with this content:
 
 ```
-54 23   *   *   *    /sbin/reboot
+30 03 * * * root /sbin/reboot
 ```
-This will reboot the gateway every night at 23:59
+This will reboot the gateway every night at 3:30 AM.
 
 ## VPN configuration
 
