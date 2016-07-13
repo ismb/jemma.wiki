@@ -45,8 +45,8 @@ the ""dal.meter.flow" service property value can be "in" or "out": it is "in" in
 
 | Name | Type | Description | Readable(R)/Writable(W)/Eventable(E) |
 | :--: | :--: | :---------- | :----------------------------------: | 
-| current | java.lang.BigDecimal | The current consumption | R,E |
-| total | java.lang.BigDecimal | The total consumption | R,E |
+| current | java.math.BigDecimal | The current consumption | R,E |
+| total | java.math.BigDecimal | The total consumption | R,E |
 
 ##DoorLock function
 
@@ -158,7 +158,7 @@ ZigBee:Washing Machine:ah.app.3521399293213671752-1:WashingMachine
 | :--: | :--- | :---------- | :----------------------------------: | 
 | temperature | java.lang.Integer | The current temperature for this cycle | R,E |
 | cycle | java.lang.Short | The current cycle for this cycle | R,W,E |
-| spin | java.math.Short | The current temperature for this spin | R,W,E |
+| spin | java.lang.Short | The current temperature for this spin | R,W,E |
 | RemoteControl | java.lang.Boolean | True if the appliance is remotely controllable | R |
 | StartTime | org.energy_home.dal.functions.data.TimeData | The current StartTime for this cycle | R,E |
 | FinishTime | org.energy_home.dal.functions.data.TimeData | The current FinishTime for this cycle | R,E |
@@ -292,7 +292,7 @@ The PowerProfile function allows to get parameters associated with the scheduled
 
 | Name | Type | Description | Readable(R)/Writable(W)/Eventable(E) |
 | :--: | :--- | :---------- | :----------------------------------: | 
-| TotalProfileNum | java.math.Short | Total number of power profile available | R |
+| TotalProfileNum | java.lang.Short | Total number of power profile available | R |
 | PowerProfilePhases | org.energy_home.dal.functions.data.PowerProfilePhasesData | The energy phases | R |
 
 *NOTE*: to see power profile, first you need to invoke getTotalProfileNum, the getPowerProfilePhases specifying as an argument a Short value referring to the power profile you want to get info about.
